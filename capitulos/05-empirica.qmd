@@ -1,11 +1,10 @@
 ---
-title: "empirica"
-author: "Miguel, Mauricio"
-format: html
-editor: visual
+title: "Análisis empírico"
+execute:
+  echo: false
+  warning: false
+  message: false
 ---
-
-## Preparación
 
 ```{r}
 # ============================================================
@@ -20,7 +19,7 @@ editor: visual
 # ---- Sección 0. Preparación (correr siempre primero) ----
 library(tidyverse)
 library(patchwork)
-setwd("D:/Documents/GITHUB/rendimiento_por_h")
+if (basename(getwd()) == "capitulos") { knitr::opts_knit$set(root.dir = normalizePath("..")); setwd("..") }
 dir.create("resultados/figuras", recursive = TRUE, showWarnings = FALSE)
 
 d <- readRDS("base_oficial/modelo_2025.rds")
@@ -55,6 +54,14 @@ guardar <- function(p, nombre, ancho = 7, alto = 5) {   # PDF vectorial, PNG y T
 ```
 
 ## Sección 1. Objetivo 1: ranking provincial de productividad
+
+::: figura-num
+**Figura 1**
+:::
+
+::: figura-titulo
+*Ranking provincial de la productividad agrícola (USD por hectárea cosechada)*
+:::
 
 ```{r}
 # ---- Sección 1. Objetivo 1: ranking provincial de productividad (Figura 1) ----
@@ -95,6 +102,14 @@ print(fig1)
 
 ## Sección 2. Objetivo 2: acceso a riego, crédito y vías
 
+::: figura-num
+**Figura 2**
+:::
+
+::: figura-titulo
+*Acceso a riego, crédito e infraestructura vial por provincia*
+:::
+
 ```{r}
 # ---- Sección 2. Objetivo 2: acceso a riego, crédito y vías (Figura 2) ----
 # El color es la posición relativa (percentil) de cada provincia en cada indicador; no depende de
@@ -131,6 +146,14 @@ print(fig2)
 ```
 
 ## Sección 3. Objetivo 3: pobreza y escolaridad rural junto a la productividad
+
+::: figura-num
+**Figura 3**
+:::
+
+::: figura-titulo
+*Pobreza y escolaridad rural junto a la productividad provincial*
+:::
 
 ```{r}
 # ---- Sección 3. Objetivo 3: pobreza y escolaridad rural junto a la productividad (Figura 3) ----
@@ -181,6 +204,14 @@ print(fig3)
 ```
 
 ## Sección 4. Objetivo 4: intensidad de la asociación con la productividad
+
+::: figura-num
+**Figura 4**
+:::
+
+::: figura-titulo
+*Intensidad de la asociación de los determinantes con la productividad*
+:::
 
 ```{r}
 # ---- Sección 4. Objetivo 4: intensidad de la asociación con la productividad (Figura 4) ----
@@ -248,19 +279,11 @@ fig4 <- (pA / pB) + plot_layout(heights = c(7, 4)) +
 
 guardar(fig4, "fig4_asociacion_productividad", ancho = 7.5, alto = 8.5)
 print(fig4)
-
-# Números detrás de las figuras (para revisar):
-print(tabA, width = Inf)
-print(tabB, width = Inf)
-cat("\nR2 del modelo del panel B:", round(summary(mB)$r.squared, 3),
-    "| R2 ajustado:", round(summary(mB)$adj.r.squared, 3), "\n")
 ```
 
-# TABLAS POR CADA OBJETIVO
+## Tablas de resultados por objetivo
 
-## Preparación
-
-```{r}
+```{r, results='asis'}
 # ============================================================
 # 09_tablas_objetivos.R
 # Una tabla (con paneles) por objetivo específico. Base final: modelo_2025.rds
@@ -272,7 +295,7 @@ cat("\nR2 del modelo del panel B:", round(summary(mB)$r.squared, 3),
 
 # ---- Sección 0. Preparación (correr siempre primero) ----
 library(tidyverse)
-setwd("D:/Documents/GITHUB/rendimiento_por_h")
+if (basename(getwd()) == "capitulos") { knitr::opts_knit$set(root.dir = normalizePath("..")); setwd("..") }
 dir.create("resultados/tablas", recursive = TRUE, showWarnings = FALSE)
 
 d <- readRDS("base_oficial/modelo_2025.rds")
@@ -303,7 +326,7 @@ pv  <- function(p) ifelse(is.na(p), "", ifelse(p < 0.001, "<0,001",
 # Una tabla con varios paneles: título, encabezado y filas de cada panel, apilados
 bloque <- function(titulo, df) list(titulo = titulo, df = mutate(df, across(everything(), as.character)))
 
-guardar_tabla <- function(bloques, archivo) {
+guardar_tabla <- function(bloques, archivo, numero, titulo) {
   ncol_max <- max(map_int(bloques, ~ ncol(.x$df)))
   rellenar <- function(v) c(v, rep("", ncol_max - length(v)))
   filas <- list()
@@ -316,8 +339,13 @@ guardar_tabla <- function(bloques, archivo) {
   }
   m <- do.call(rbind, filas)
   write_excel_csv2(as.data.frame(m), file.path("resultados/tablas", archivo), col_names = FALSE)
-  for (b in bloques) { cat("\n", b$titulo, "\n"); print(b$df, width = Inf, n = 40) }
-  cat("\nGuardado en resultados/tablas/", archivo, "\n", sep = "")
+  cat("\n\n::: {.tabla-num}\n**Tabla ", numero, "**\n:::\n\n", sep = "")
+  cat("::: {.tabla-titulo}\n*", titulo, "*\n:::\n\n", sep = "")
+  for (b in bloques) {
+    cat("\n*", b$titulo, "*\n\n", sep = "")
+    cat(knitr::kable(b$df), sep = "\n")
+    cat("\n")
+  }
 }
 
 # ---- Sección 1. Tabla 1 (Objetivo 1): distribución de la productividad, con ANOVA ----
@@ -389,7 +417,8 @@ guardar_tabla(list(
   bloque("Panel B. Distribución de la productividad por región natural (USD por hectárea)", B1),
   bloque("Panel C. ANOVA de un factor: log10 de la productividad según región natural", C1),
   bloque("Panel D. Supuestos, pruebas de robustez y comparaciones por pares entre regiones", D1p)),
-  "tabla1_objetivo1_distribucion.csv")
+  "tabla1_objetivo1_distribucion.csv", 1,
+  "Distribución de la productividad agrícola por provincia y región natural")
 
 # ---- Sección 2. Tabla 2 (Objetivo 2): acceso a riego, crédito y vías ----
 vars2 <- c(riego_pct = "Riego (% de la superficie cosechada)", credito_usd_ha = "Crédito agrícola (USD/ha)",
@@ -418,7 +447,8 @@ B2 <- map_dfr(names(vars2), function(v) {
 guardar_tabla(list(
   bloque("Panel A. Estadísticos descriptivos del acceso a riego, crédito y vías (23 provincias, 2025)", A2),
   bloque("Panel B. Mediana de cada indicador por región natural y prueba de diferencias entre regiones", B2)),
-  "tabla2_objetivo2_acceso.csv")
+  "tabla2_objetivo2_acceso.csv", 2,
+  "Acceso a riego, crédito e infraestructura vial por provincia")
 
 # ---- Sección 3. Tabla 3 (Objetivo 3): pobreza rural y escolaridad ----
 vars3 <- c(pobreza_rural_pct = "Pobreza rural (%)", escolaridad_rural_anios = "Escolaridad rural (años)")
@@ -454,7 +484,8 @@ guardar_tabla(list(
   bloque("Panel B. Pobreza y escolaridad según el desempeño productivo (Bajo: cuartil inferior; Alto: cuartil superior)",
          tab_grupo("desempeno")),
   bloque("Panel C. Pobreza y escolaridad según la región natural", tab_grupo("region"))),
-  "tabla3_objetivo3_contexto.csv")
+  "tabla3_objetivo3_contexto.csv", 3,
+  "Pobreza y escolaridad rural según desempeño productivo y región natural")
 
 # ---- Sección 4. Tabla 4 (Objetivo 4): intensidad de la asociación con la productividad ----
 vars4 <- c(riego_pct = "Riego (%)", credito_usd_ha = "Crédito (USD/ha)",
@@ -564,5 +595,6 @@ guardar_tabla(list(
                 "Productividad y crédito en log10; coeficientes en desviaciones estándar"), A4),
   bloque("Panel B. Ajuste y diagnóstico del modelo de determinantes (riego, crédito, vías arteriales y colectoras)", B4),
   bloque("Panel C. Modelo ampliado: se añaden pobreza y escolaridad rural como variables de contexto", C4)),
-  "tabla4_objetivo4_asociacion.csv")
+  "tabla4_objetivo4_asociacion.csv", 4,
+  "Intensidad de la asociación entre los determinantes y la productividad")
 ```

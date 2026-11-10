@@ -17,7 +17,9 @@ book:
     - 01-introduccion.qmd
     - 02-objetivos.qmd
     - 03-marco-teorico.qmd
-    - 04-referencias-apa7.qmd
+    - 04-revision-literatura.qmd
+    - 05-empirica.qmd
+    - 06-referencias-apa7.qmd
   page-footer: ""
   search: true
   repo-actions: none

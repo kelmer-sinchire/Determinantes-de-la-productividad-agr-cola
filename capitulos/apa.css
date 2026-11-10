@@ -152,3 +152,56 @@
   line-height: 2;
   margin: 0;
 }
+
+/* Número y título de tablas y figuras (APA 7) */
+#quarto-document-content .tabla-num,
+#quarto-document-content .tabla-num p,
+#quarto-document-content .figura-num,
+#quarto-document-content .figura-num p {
+  text-indent: 0;
+  text-align: left;
+  font-weight: bold;
+  font-size: 12pt;
+  line-height: 1.5;
+  margin-top: 1.2em;
+  margin-bottom: 0;
+}
+
+#quarto-document-content .tabla-titulo,
+#quarto-document-content .tabla-titulo p,
+#quarto-document-content .figura-titulo,
+#quarto-document-content .figura-titulo p {
+  text-indent: 0;
+  text-align: left;
+  font-style: italic;
+  font-size: 12pt;
+  line-height: 1.5;
+  margin-top: 0;
+  margin-bottom: 0.6em;
+}
+
+/* Tablas con estilo APA: bordes horizontales, sin líneas verticales */
+#quarto-document-content table {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 11pt;
+  border-collapse: collapse;
+  border-top: 1.5px solid #000;
+  border-bottom: 1.5px solid #000;
+  margin: 0.4em 0 1.2em 0;
+  width: 100%;
+}
+
+#quarto-document-content thead {
+  border-bottom: 1.5px solid #000;
+}
+
+#quarto-document-content th,
+#quarto-document-content td {
+  border-left: none !important;
+  border-right: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  padding: 4px 8px;
+  vertical-align: top;
+  text-align: left;
+}
