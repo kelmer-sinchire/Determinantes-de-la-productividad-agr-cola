@@ -177,32 +177,45 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="objetivo-descriptivo" class="level2">
-<h2 class="anchored" data-anchor-id="objetivo-descriptivo">2.1. Objetivo descriptivo</h2>
-<p>Describir el comportamiento de la productividad agrícola en las provincias del Ecuador y su relación con el riego, el crédito agrícola y la infraestructura vial, a fin de identificar cuál de estos factores se asocia en mayor medida con las diferencias entre provincias.</p>
+<section id="objetivo-general" class="level2">
+<h2 class="anchored" data-anchor-id="objetivo-general">2.1. Objetivo general</h2>
+<p>Analizar la productividad agrícola de los 39 cantones del Zonal 7 del Ecuador —los 14 de El Oro, los 16 de Loja y los 9 de Zamora Chinchipe— y determinar cuál de los factores considerados (riego, crédito agrícola e infraestructura vial) se asocia en mayor medida con las diferencias entre cantones, tomando en cuenta el contexto social rural y la vecindad geográfica.</p>
 <section id="objetivos-específicos-del-componente-descriptivo" class="level3">
 <h3 class="anchored" data-anchor-id="objetivos-específicos-del-componente-descriptivo">Objetivos específicos del componente descriptivo</h3>
 <ol type="1">
-<li>Describir la distribución provincial de la productividad agrícola (USD por hectárea) e identificar las provincias de mayor y menor desempeño.</li>
-<li>Caracterizar el acceso a riego, el crédito por hectárea y la red vial (total, arterial y colectora) en cada provincia.</li>
-<li>Describir las condiciones de pobreza rural y escolaridad que acompañan a la productividad en cada provincia.</li>
+<li>Describir la distribución de la productividad agrícola (USD por hectárea) en los 39 cantones e identificar los de mayor y menor desempeño, tanto en el conjunto del Zonal 7 como al interior de cada provincia; por ejemplo, contrastar el comportamiento de cantones bananeros como El Guabo y Pasaje con el de cantones cafeteros como Puyango o Yantzaza.</li>
+<li>Caracterizar el acceso a riego, el crédito por hectárea y la red vial (total, arterial y colectora) en cada cantón, y documentar las diferencias entre la realidad de Machala y Huaquillas, los valles de Loja y los cantones amazónicos de Zamora Chinchipe.</li>
+<li>Describir las condiciones de pobreza rural y escolaridad que acompañan a la productividad cantonal, sin interpretarlas como causas directas, y explorar si los cantones de frontera muestran un patrón distinto al del resto.</li>
+<li>Construir una base de datos cantonal homogénea, con fuentes y criterios de agregación documentados, que permita comparar de manera consistente a los 39 cantones y sirva de soporte a la etapa empírica.</li>
 </ol>
 </section>
 </section>
 <section id="objetivo-de-modelación" class="level2">
 <h2 class="anchored" data-anchor-id="objetivo-de-modelación">2.2. Objetivo de modelación</h2>
-<p>Estimar un modelo econométrico que cuantifique el efecto del riego, el crédito agrícola y la infraestructura vial sobre la productividad agrícola provincial, controlando por la pobreza rural y la escolaridad rural, para determinar cuál de estos factores resulta más determinante.</p>
+<p>Estimar un modelo econométrico que cuantifique la asociación entre el riego, el crédito agrícola, la infraestructura vial y la productividad agrícola cantonal, controlando por la pobreza y la escolaridad rural, para establecer qué factor presenta la mayor importancia relativa y si la productividad de los cantones vecinos está relacionada entre sí.</p>
 <section id="objetivos-específicos-del-componente-de-modelación" class="level3">
 <h3 class="anchored" data-anchor-id="objetivos-específicos-del-componente-de-modelación">Objetivos específicos del componente de modelación</h3>
 <ol type="1">
-<li>Especificar y estimar un modelo de regresión múltiple de la productividad agrícola (USD por hectárea) en función del porcentaje de superficie con riego, el crédito por hectárea y la densidad de la red vial, incorporando la pobreza y la escolaridad rural como variables de control.</li>
-<li>Comparar la magnitud relativa de los efectos de cada variable explicativa mediante coeficientes estandarizados, a fin de establecer su importancia en la explicación de la productividad.</li>
-<li>Contrastar el efecto diferenciado de las vías arteriales y las vías colectoras sobre la productividad.</li>
-<li>Evaluar la presencia de dependencia espacial entre provincias mediante el índice de Moran y verificar la robustez del modelo con pruebas de diagnóstico (multicolinealidad, heterocedasticidad y normalidad de los residuos).</li>
+<li>Especificar y estimar un modelo de regresión múltiple de la productividad agrícola cantonal en función del porcentaje de superficie con riego, el crédito por hectárea y la densidad de la red vial, incorporando la pobreza y la escolaridad rural como variables de control.</li>
+<li>Comparar la magnitud relativa de los efectos mediante coeficientes estandarizados, de modo que sea posible ordenar la importancia de factores medidos en unidades distintas y responder, con evidencia, cuál de los tres pesa más en el Zonal 7.</li>
+<li>Contrastar el efecto diferenciado de las vías arteriales y las colectoras: las primeras conectan el Zonal 7 con los grandes mercados y el paso de Huaquillas; las segundas recogen la producción de cantones como Saraguro, Palanda o Yacuambi y la llevan a esos corredores.</li>
+<li>Evaluar la dependencia espacial entre cantones mediante el índice de Moran y, si se detecta, considerar especificaciones de rezago o error espacial como complemento del modelo principal.</li>
+<li>Verificar la robustez de los resultados mediante diagnósticos de multicolinealidad, normalidad, heterocedasticidad, observaciones influyentes y estabilidad de los coeficientes, prestando especial atención a cantones atípicos por su tamaño o por la composición de sus cultivos.</li>
 </ol>
-
-
 </section>
+</section>
+<section id="hipótesis" class="level2">
+<h2 class="anchored" data-anchor-id="hipótesis">2.3. Hipótesis</h2>
+<p>A partir del marco teórico, se contrastan las siguientes hipótesis, formuladas a nivel cantonal:</p>
+<ul>
+<li><strong>H1.</strong> A mayor proporción de superficie con riego, mayor productividad agrícola cantonal; se espera que esta relación sea más notoria en los valles secos de Loja que en los cantones más húmedos de Zamora Chinchipe.</li>
+<li><strong>H2.</strong> A mayor crédito agrícola por hectárea, mayor productividad agrícola cantonal, en particular donde el financiamiento llega a cultivos de alto valor como banano, cacao y café.</li>
+<li><strong>H3.</strong> A mayor densidad de infraestructura vial, mayor productividad agrícola cantonal, con un efecto diferenciado entre vías arteriales y colectoras.</li>
+<li><strong>H4.</strong> La productividad de los cantones vecinos presenta dependencia espacial, es decir, no se distribuye de manera independiente en el territorio; cabe esperar vecindades entre cantones de El Oro y del norte de Loja, y entre los cantones del sur de Zamora Chinchipe.</li>
+</ul>
+<p>Los resultados se interpretarán como asociaciones. Dado el diseño transversal y el tamaño de la muestra, las hipótesis se evalúan en términos de consistencia con la evidencia, no como pruebas definitivas de causalidad.</p>
+
+
 </section>
 
 </main> <!-- /main -->
