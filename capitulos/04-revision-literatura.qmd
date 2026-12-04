@@ -29,140 +29,184 @@ execute:
 </style>
 ```
 
-Esta revisión no parte de una lista de autores, sino de una inquietud concreta: qué explica que un cantón bananero de El Oro, un valle cafetero de Loja y una ladera cacaotera de Zamora Chinchipe tengan desempeños distintos. Por eso se organiza alrededor de los tres factores del modelo riego, crédito y vialidad y de las condiciones que acompañan la producción en cada territorio. Se priorizan trabajos que ayudan a discutir la escala de análisis, porque pasar de 23 provincias a 39 cantones es una decisión metodológica central de este estudio. La mayoría de los estudios revisados mide la productividad en la finca, el municipio o la provincia; los trabajos cantonales son menos frecuentes y casi ninguno compara el peso relativo de los tres factores dentro de una zona productiva específica como el Zonal 7. En cada tabla, la última columna traduce el aporte de cada fuente a la pregunta de investigación. Las referencias siguen el formato APA 7 y se recopilan íntegramente en el capítulo de referencias.
+<!--
+NOTAS DE REVISIÓN (no se muestran en el documento final):
+- Entradas 7 y 20, 17 y 23, 15 y 21, 36 y 37 están duplicadas (misma fuente).
+- Entrada 12: "Zhou et al." está incompleta; APA 7 pide listar los autores (hasta 20).
+- Entrada 14: falta el nombre de la revista.
+- Entrada 10: falta el DOI.
+- Entradas 30 y 4: informes; verificar si corresponde incluir URL.
+- Entradas sin autor: en APA 7 el título pasa a la posición del autor.
+-->
+
+La revisión se organiza alrededor de los tres factores del modelo —riego, crédito y vialidad— y de las condiciones que acompañan la producción en el territorio. Como el estudio adopta un panel de provincias ecuatorianas para el periodo 2022-2025, se presta especial atención a los trabajos que permiten discutir la evolución temporal de la productividad y la comparación entre territorios. La literatura revisada suele medir la productividad a nivel de finca, municipio o provincia, y son menos frecuentes los estudios que combinan varias provincias y varios años; esa es precisamente la contribución que se busca con este diseño. En cada tabla, la última columna resume el aporte de la fuente a la pregunta de investigación.
 
 ## Productividad agrícola y brechas entre territorios
 
-Antes de hablar de riego o de crédito conviene preguntarse qué se está midiendo. Cuando un cantón como Machala aparece por encima de uno como Saraguro, ¿habla eso de mejoras en la finca o del peso de cultivos y precios distintos? Los trabajos de esta tabla ayudan a poner en contexto esa comparación y a justificar por qué la escala cantonal importa.
-
 ::: {.tabla-num}
-Tabla 2
+Tabla 1
 :::
 
 ::: {.tabla-titulo}
 Literatura sobre productividad agrícola y brechas entre territorios
 :::
 
-| N.º | Referencia bibliográfica | Aporte para el análisis del Zonal 7 |
+| N.º | Referencia bibliográfica | Aporte a la investigación |
 |:---|:--------------------------------------------|:--------------------------|
-| 1 | Omotilewa, O. J., Jayne, T. S., Muyanga, M., Aromolaran, A. B., Liverpool-Tasie, L. S. O., y Awokuse, T. (2021). A revisit of farm size and productivity: Empirical evidence from a wide range of farm sizes in Nigeria. *World Development*, *146*, Article 105592. https://doi.org/10.1016/j.worlddev.2021.105592 | Examina la relación entre el tamaño de la explotación y la productividad. Advierte que la escala importa: agregar fincas en unidades territoriales grandes puede ocultar diferencias que sí aparecen al mirar cantones. |
-| 2 | Impact of human capital and remittances on agricultural productivity in Bangladesh. (2025). *Journal of Agriculture and Food Research*, *22*, Article 102073. https://doi.org/10.1016/j.jafr.2025.102073 | Relaciona educación, salud, tecnología y remesas con la productividad laboral agrícola; respalda incluir la escolaridad rural como variable de contexto. |
-| 3 | Productivity in the agricultural sector: A global outlook from a Latin American perspective. (2021). *International Journal of Agriculture and Natural Resources*, *48*(3). https://doi.org/10.7764/ijanr.v48i3.2341 | Compara la productividad en América Latina y considera la infraestructura y las variables macroeconómicas como determinantes; da contexto regional al caso ecuatoriano. |
-| 4 | Zaman, K. (2024). Total factor productivity, transitional dynamics and endogenous growth accounting for Latin America: Evidence from two centuries' data. *Economics of Transition and Institutional Change*, *32*(4), 1079–1103. https://doi.org/10.1111/ecot.12411 | Aporta un marco regional para entender la productividad, la innovación y los efectos de conocimiento, útil para interpretar las brechas entre cantones. |
-| 5 | Touch, V., Tan, D. K. Y., Cook, B. R., Liu, D. L., Cross, R., Tran, T. A., Utomo, A., Yous, S., Grunbuhel, C., y Cowie, A. (2024). Smallholder farmers' challenges and opportunities: Implications for agricultural production, environment and food security. *Journal of Environmental Management*, *370*, Article 122536. https://doi.org/10.1016/j.jenvman.2024.122536 | Presenta una visión integral de los factores que condicionan la producción de pequeños agricultores y la seguridad alimentaria. |
+| 1 | Omotilewa, O. J., Jayne, T. S., Muyanga, M., Aromolaran, A. B., Liverpool-Tasie, L. S. O., y Awokuse, T. (2021). A revisit of farm size and productivity: Empirical evidence from a wide range of farm sizes in Nigeria. *World Development*, *146*, Article 105592. https://doi.org/10.1016/j.worlddev.2021.105592 | Examina la relación entre el tamaño de las explotaciones y la productividad agrícola, aportando evidencia empírica de un país en desarrollo. |
+| 2 | Impact of human capital and remittances on agricultural productivity in Bangladesh. (2025). *Journal of Agriculture and Food Research*, *22*, Article 102073. https://doi.org/10.1016/j.jafr.2025.102073 | Examina cómo la educación, la salud, la tecnología y las remesas se relacionan con la productividad laboral agrícola. |
 
 ## Riego y productividad agrícola
 
-El agua no cumple la misma función en Catamayo que en Yantzaza. En los valles secos de Loja puede cambiar el calendario de siembra; en la Amazonía sur suele ser un complemento. Los estudios siguientes permiten matizar la hipótesis H1 en lugar de aplicarla de forma uniforme a los 39 cantones.
-
 ::: {.tabla-num}
-Tabla 3
+Tabla 2
 :::
 
 ::: {.tabla-titulo}
 Literatura sobre riego y productividad agrícola
 :::
 
-| N.º | Referencia bibliográfica | Aporte para el análisis del Zonal 7 |
+| N.º | Referencia bibliográfica | Aporte a la investigación |
 |:---|:--------------------------------------------|:--------------------------|
-| 6 | Adhikari, R., Foster, T., Paudel, G. P., Urfels, A., Adhikari, S., y Krupnik, T. J. (2025). Impact of irrigation pump ownership on farm productivity in rice-wheat cropping systems of Nepal Terai. *Water Resources and Economics*, Article 100264. https://doi.org/10.1016/j.wre.2025.100264 | Muestra que reducir el costo de acceso al agua aumenta la productividad; sirve para discutir la hipótesis H1 en cantones con riego tecnificado. |
-| 7 | Freitas, C. O., Silva, F. de F., y Neves, M. C. R. (2021). *A stochastic frontier approach applied to farms to selected Andean countries* (Technical Note). Inter-American Development Bank. https://doi.org/10.18235/0003660 | Incluye a Ecuador en el análisis andino y encuentra que el riego incrementa el valor de la producción; aporta evidencia regional cercana al Zonal 7. |
-| 8 | Smallholder irrigation and poverty reduction in developing countries: A review. (2023). *Heliyon*, *9*(2), Article e13341. https://doi.org/10.1016/j.heliyon.2023.e13341 | Revisa los efectos del riego a pequeña escala sobre productividad, seguridad alimentaria y medios de vida; ayuda a interpretar el contexto rural de Loja y Zamora Chinchipe. |
-| 9 | Impact of water productivity and irrigated area expansion on irrigation water consumption and food production in China in last four decades. (2024). *Agricultural Water Management*, *304*, Article 109100. https://doi.org/10.1016/j.agwat.2024.109100 | Analiza cómo la expansión del área irrigada y la productividad del agua inciden en el consumo hídrico y la producción; advierte que más riego no siempre equivale a más eficiencia. |
-| 10 | Hussain, I., y Hanjra, M. A. (2004). Irrigation and poverty alleviation: Review of the empirical evidence. *Irrigation and Drainage*, *53*(1), 1–15. | Referencia clásica que sostiene la relación positiva entre riego y productividad, y la conecta con la reducción de la pobreza rural. |
+| 3 | Adhikari, R., Foster, T., Paudel, G. P., Urfels, A., Adhikari, S., y Krupnik, T. J. (2025). Impact of irrigation pump ownership on farm productivity in rice-wheat cropping systems of Nepal Terai. *Water Resources and Economics*, Article 100264. https://doi.org/10.1016/j.wre.2025.100264 | Encuentra que la propiedad de bombas de riego reduce los costos de acceso al agua y aumenta la productividad de arroz y trigo. |
+| 4 | Freitas, C. O., Silva, F. de F., y Neves, M. C. R. (2021). *A stochastic frontier approach applied to farms to selected Andean countries* (Technical Note). Inter-American Development Bank. https://doi.org/10.18235/0003660 | Incluye a Ecuador en el análisis andino y encuentra que el riego aumenta el valor de la producción; también examina la eficiencia técnica. |
 
 ## Crédito agrícola y productividad
 
-La pregunta aquí no es solo si existe crédito, sino quién lo recibe y para qué. Un productor de café de Puyango que renueva su plantación no enfrenta las mismas restricciones que un bananero de El Guabo. La evidencia reunida en esta tabla sirve para interpretar la hipótesis H2 con ese matiz cantonal.
+::: {.tabla-num}
+Tabla 3
+:::
+
+::: {.tabla-titulo}
+Literatura sobre crédito agrícola y productividad (I)
+:::
+
+| N.º | Referencia bibliográfica | Aporte a la investigación |
+|:---|:--------------------------------------------|:--------------------------|
+| 5 | Balana, B. B., y Oyeyemi, M. A. (2022). Agricultural credit constraints in smallholder farming in developing countries: Evidence from Nigeria. *World Development Sustainability*, *1*, Article 100012. https://doi.org/10.1016/j.wds.2022.100012 | Identifica restricciones de oferta y demanda que limitan el acceso al crédito de pequeños productores agrícolas. |
+| 6 | Chandio, A. A., Jiang, Y., Wei, F., y Guangshun, X. (2018). Effects of agricultural credit on wheat productivity of small farms in Sindh, Pakistan. *Agricultural Finance Review*, *78*(5), 592–610. https://doi.org/10.1108/AFR-02-2017-0010 | Evalúa cómo los créditos de corto y largo plazo se relacionan con la productividad del trigo en pequeñas explotaciones. |
+| 7 | Impact of credit access on farm performance: Does source of credit matter? (2023). *Heliyon*, *9*(9), Article e19720. https://doi.org/10.1016/j.heliyon.2023.e19720 | Compara el crédito formal e informal y encuentra mejoras en productividad y eficiencia técnica, especialmente con financiamiento institucional. |
+
+## Infraestructura vial y productividad
 
 ::: {.tabla-num}
 Tabla 4
 :::
 
 ::: {.tabla-titulo}
-Literatura sobre crédito agrícola y productividad
+Literatura sobre infraestructura vial y productividad (I)
 :::
 
-| N.º | Referencia bibliográfica | Aporte para el análisis del Zonal 7 |
+| N.º | Referencia bibliográfica | Aporte a la investigación |
 |:---|:--------------------------------------------|:--------------------------|
-| 11 | Balana, B. B., y Oyeyemi, M. A. (2022). Agricultural credit constraints in smallholder farming in developing countries: Evidence from Nigeria. *World Development Sustainability*, *1*, Article 100012. https://doi.org/10.1016/j.wds.2022.100012 | Identifica restricciones de oferta y demanda que limitan el acceso al crédito; útil para interpretar por qué el financiamiento no llega igual a todos los cantones. |
-| 12 | Chandio, A. A., Jiang, Y., Wei, F., y Guangshun, X. (2018). Effects of agricultural credit on wheat productivity of small farms in Sindh, Pakistan. *Agricultural Finance Review*, *78*(5), 592–610. https://doi.org/10.1108/AFR-02-2017-0010 | Evalúa la relación entre crédito de corto y largo plazo y productividad en pequeñas explotaciones. |
-| 13 | Impact of credit access on farm performance: Does source of credit matter? (2023). *Heliyon*, *9*(9), Article e19720. https://doi.org/10.1016/j.heliyon.2023.e19720 | Compara crédito formal e informal y encuentra mejoras en productividad y eficiencia técnica, especialmente con financiamiento institucional. |
-| 14 | Houensou, D. A., Goudjo, G. G., y Senou, M. M. (2021). Access to finance and difference in family farm productivity in Benin: Evidence from small farms. *Scientific African*, *13*, Article e00940. https://doi.org/10.1016/j.sciaf.2021.e00940 | Estudia las diferencias de productividad entre explotaciones familiares según su acceso al financiamiento. |
-| 15 | Financial credit and cocoa productivity-enhancement agronomic practices in Ghana. (2025). *Scientific African*, *28*, Article e02691. https://doi.org/10.1016/j.sciaf.2025.e02691 | Relaciona el crédito con la adopción de prácticas para elevar la productividad del cacao, cultivo presente en el Zonal 7. |
-| 16 | Impact of agricultural credit on coffee productivity in Kenya. (2024). *World Development Sustainability*, *5*, Article 100166. https://doi.org/10.1016/j.wds.2024.100166 | Evalúa un programa de crédito para pequeños productores de café; pertinente para los cantones cafeteros de Loja y Zamora Chinchipe. |
-| 17 | Impacts of multivalued interventions on maize farmers' welfare: Evidence from SIPMA development project in Ghana. (2024). *Heliyon*, Article e40325. https://doi.org/10.1016/j.heliyon.2024.e40325 | Analiza los efectos conjuntos de crédito, acceso a mercados y capacitación; ilustra por qué estos factores suelen aparecer juntos en el territorio. |
-| 18 | Demand and supply constraints of credit in smallholder farming: Evidence from Ethiopia and Tanzania. (2022). *World Development*, *159*, Article 106033. https://doi.org/10.1016/j.worlddev.2022.106033 | Examina restricciones de oferta y demanda de crédito y sus diferencias entre hogares. |
-| 19 | Farm productivity under financial constraints in developing countries: Evidence from maize smallholder farmers in Burkina Faso. (2022). *Agricultural and Resource Economics Review*, *51*(2), 380–390. https://doi.org/10.1017/age.2022.8 | Relaciona las restricciones financieras con la productividad del maíz. |
-| 20 | Adoption of drought tolerant maize varieties and farmers' access to credit in Nigeria: Implications on productivity. (2023). *Sustainable Futures*, *6*, Article 100142. https://doi.org/10.1016/j.sftr.2023.100142 | Muestra que el crédito incide en la adopción de tecnología y, por esa vía, en la productividad. |
-| 21 | Feder, G., Lau, L. J., Lin, J. Y., y Luo, X. (1990). The relationship between credit and productivity in Chinese agriculture: A microeconomic model of disequilibrium. *American Journal of Agricultural Economics*, *72*(5), 1151–1157. | Modelo de referencia para la hipótesis H2: el crédito permite invertir cuando el productor enfrenta restricciones. |
-| 22 | Stiglitz, J. E., y Weiss, A. (1981). Credit rationing in markets with imperfect information. *The American Economic Review*, *71*(3), 393–410. | Explica el racionamiento del crédito por información imperfecta; funda teóricamente la inclusión del financiamiento como determinante. |
+| 8 | Akintayo, O., Oyedokun, M., y Akindele, M. (2022). Agricultural productivity and access to market among farmers in Ekiti State, Nigeria. *Agro-Science*, *21*(2), 79–84. https://doi.org/10.4314/as.v21i2.9 | Relaciona la productividad agrícola con el acceso a mercados, un aspecto conectado con la disponibilidad y calidad de la infraestructura de transporte. |
 
-## Infraestructura vial, mercados y productividad
-
-En el Zonal 7 las carreteras no son un decorado: unen Huaquillas con Machala, bajan de Loja a Zamora y permiten que cantones como Palanda o Yacuambi saquen su producción. Esta tabla reúne trabajos que ayudan a distinguir entre la conexión troncal y las vías que recogen la cosecha local, tal como se plantea en la hipótesis H3.
+## Evidencia para Ecuador
 
 ::: {.tabla-num}
 Tabla 5
 :::
 
 ::: {.tabla-titulo}
-Literatura sobre infraestructura vial, acceso a mercados y productividad
+Evidencia empírica para Ecuador y rutas de pobreza
 :::
 
-| N.º | Referencia bibliográfica | Aporte para el análisis del Zonal 7 |
+| N.º | Referencia bibliográfica | Aporte a la investigación |
 |:---|:--------------------------------------------|:--------------------------|
-| 23 | Akintayo, O., Oyedokun, M., y Akindele, M. (2022). Agricultural productivity and access to market among farmers in Ekiti State, Nigeria. *Agro-Science*, *21*(2), 79–84. https://doi.org/10.4314/as.v21i2.9 | Vincula productividad y acceso a mercados, aspecto estrechamente ligado a la red vial cantonal. |
-| 24 | Zhangallimbay, D., y Ordóñez, M. (2022). Efficiency in agricultural production: An analysis of the effect of road construction in productive areas of Ecuador. *Cuestiones Económicas*. https://estudioseconomicos.bce.fin.ec/index.php/RevistaCE/article/view/395 | Evalúa proyectos viales en El Oro y Manabí y reporta efectos positivos sobre la productividad bananera y las ventas de cultivos permanentes; es la evidencia más directa para el Zonal 7. |
-| 25 | Aggarwal, S. (2018). Do rural roads create pathways out of poverty? Evidence from India. *Journal of Development Economics*, *133*, 375–395. | Muestra cómo los caminos rurales modifican oportunidades económicas y decisiones productivas de los hogares. |
-| 26 | Tamene, S., y Megento, T. L. (2017). The effect of rural road transport infrastructure on smallholder farmers' agricultural productivity in Horro Guduru Wollega Zone, Western Ethiopia. *Acta Universitatis Carolinae, Geographica*, *52*(1), 89–99. https://doi.org/10.14712/23361980.2017.7 | Estudia cómo la distancia y el acceso vial se relacionan con la productividad de pequeños agricultores. |
-| 27 | Rural roads, agricultural extension, and productivity. (2023). *Journal of Development Economics*, *162*, Article 103048. https://doi.org/10.1016/j.jdeveco.2023.103048 | Aborda la complementariedad entre caminos rurales, extensión agrícola y productividad. |
-| 28 | Gains from market integration: Welfare effects of new rural roads in Ethiopia. (2024). *Journal of Development Economics*, *168*, Article 103252. https://doi.org/10.1016/j.jdeveco.2024.103252 | Analiza efectos de nuevas carreteras sobre la integración de mercados y el bienestar rural. |
-| 29 | Kiprono, P., y Matsumoto, T. (2018). Roads and farming: The effect of infrastructure improvement on agricultural intensification in South-Western Kenya. *Agrekon*, *57*(3–4), 198–220. https://doi.org/10.1080/03031853.2018.1518149 | Examina la relación entre mejora vial e intensificación agrícola. |
-| 30 | Dercon, S., Gilligan, D. O., Hoddinott, J., y Woldehanna, T. (2009). The impact of agricultural extension and roads on poverty and consumption growth in fifteen Ethiopian villages. *American Journal of Agricultural Economics*, *91*(4), 1007–1021. https://doi.org/10.1111/j.1467-8276.2009.01325.x | Evalúa conjuntamente vías y extensión agrícola en el desarrollo rural. |
-| 31 | Fan, S., y Chan-Kang, C. (2005). *Road development, economic growth, and poverty reduction in China* (Research Report 138). International Food Policy Research Institute. | Complementa la discusión sobre vialidad, crecimiento y reducción de la pobreza. |
-| 32 | Jacoby, H. G. (2000). Access to markets and the benefits of rural roads. *The Economic Journal*, *110*(465), 713–737. https://doi.org/10.1111/1468-0297.00562 | Analiza los beneficios económicos del acceso a mercados por caminos rurales; respalda la distinción entre vías arteriales y colectoras. |
-| 33 | Binswanger, H. P., Khandker, S. R., y Rosenzweig, M. R. (1993). How infrastructure and financial institutions affect agricultural output and investment in India. *Journal of Development Economics*, *41*(2), 337–366. | Trata infraestructura y financiamiento como factores complementarios de la producción agrícola, clave para interpretar los tres determinantes en conjunto. |
-| 34 | Fan, S., Hazell, P., y Thorat, S. (2000). Government spending, growth and poverty in rural India. *American Journal of Agricultural Economics*, *82*(4), 1038–1051. | Relaciona el gasto público en infraestructura con crecimiento y pobreza rural. |
+| 9 | Zhangallimbay, D., y Ordóñez, M. (2022). Efficiency in agricultural production: An analysis of the effect of road construction in productive areas of Ecuador. *Cuestiones Económicas*. https://estudioseconomicos.bce.fin.ec/index.php/RevistaCE/article/view/395 | Evalúa proyectos viales en El Oro y Manabí y encuentra efectos positivos sobre la productividad bananera y las ventas de cultivos permanentes. |
+| 10 | Aggarwal, S. (2018). Do rural roads create pathways out of poverty? Evidence from India. *Journal of Development Economics*, *133*, 375–395. | Aporta evidencia sobre cómo la conexión vial rural puede modificar las oportunidades económicas de los hogares y facilitar cambios productivos. |
 
-## Productividad total de los factores e inversión pública
-
-Además de los tres factores inmediatos, importa el entorno en que se usan: gasto público, políticas territoriales y disponibilidad de información. Estos trabajos complementan la lectura del Zonal 7 como una zona productiva con reglas y decisiones propias, no como un simple promedio de tres provincias.
+## Riego y productividad agrícola
 
 ::: {.tabla-num}
 Tabla 6
 :::
 
 ::: {.tabla-titulo}
-Literatura sobre productividad total de los factores e inversión pública
+Literatura sobre riego y productividad agrícola (II)
 :::
 
-| N.º | Referencia bibliográfica | Aporte para el análisis del Zonal 7 |
+| N.º | Referencia bibliográfica | Aporte a la investigación |
 |:---|:--------------------------------------------|:--------------------------|
-| 35 | Ma, Q., y Li, X. (2025). The impact of fiscal-financial synergistic support for agriculture on agricultural total factor productivity: Based on provincial panel data in China. *International Review of Economics & Finance*, *103*, Article 104556. https://doi.org/10.1016/j.iref.2025.104556 | Encuentra que el apoyo fiscal y financiero coordinado favorece la productividad total de los factores. |
-| 36 | Li, J., y Yu, Y. (2025). Impact of government public data openness on agricultural total factor productivity. *International Review of Economics & Finance*, *104*, Article 104561. https://doi.org/10.1016/j.iref.2025.104561 | Discute el valor de la información pública para medir y mejorar la productividad; pertinente cuando se construye una base cantonal. |
-| 37 | The impact of place-based policy on agricultural green total factor productivity: Evidence from China. (2026). *Economic Analysis and Policy*, *89*, 287–305. https://doi.org/10.1016/j.eap.2025.12.007 | Evalúa políticas territoriales y destaca el papel de la infraestructura y las finanzas; conecta con la idea de una zona productiva como unidad de análisis. |
-| 38 | Examining foreign direct investment effects on agricultural productivity in Sub-Saharan African economies. (2025). *International Economics*, *184*, Article 100654. https://doi.org/10.1016/j.inteco.2025.100654 | Estudia la inversión externa y su relación con la productividad total de los factores agrícolas. |
-| 39 | Li, T., Ormeño-Candelario, V., y Chen, X. (2026). Assessing agricultural green total factor productivity in Latin America. *Agribusiness*, *42*(2), 784–797. https://doi.org/10.1002/agr.22006 | Ofrece evidencia regional sobre productividad con consideraciones ambientales, útil para matizar el uso del valor por hectárea. |
+| 11 | Smallholder irrigation and poverty reduction in developing countries: A review. (2023). *Heliyon*, *9*(2), Article e13341. https://doi.org/10.1016/j.heliyon.2023.e13341 | Revisa evidencia sobre los efectos del riego a pequeña escala en productividad, seguridad alimentaria y medios de vida rurales. |
+| 12 | Zhou et al. (2025). Exploring the impact of irrigation on China's crop TFP: Insights from a structural break analysis. *Asia & the Pacific Policy Studies*, *12*(1). https://doi.org/10.1002/app5.70007 | Examina la relación entre riego y productividad total de los factores agrícolas. |
+| 13 | Impact of water productivity and irrigated area expansion on irrigation water consumption and food production in China in last four decades. (2024). *Agricultural Water Management*, *304*, Article 109100. https://doi.org/10.1016/j.agwat.2024.109100 | Analiza cómo la expansión del área irrigada y la productividad del agua inciden en el consumo hídrico y la producción agrícola. |
+| 14 | Kumar, A., Bathla, S., Elumalai, K., y Saroj, S. (2025). Irrigation governance, private investment and agricultural productivity in India. https://doi.org/10.1177/09713441251395487 | Relaciona gobernanza del riego e inversión privada con la productividad. |
 
-## Contexto social, enfoque espacial y estrategia metodológica
-
-Cerrar la revisión con herramientas de lectura del territorio responde a una convicción: los cantones no son islas. Saraguro se parecerá más a Gonzanamá que a Santa Rosa, y Yantzaza más a Palanda que a Zapotillo. Los trabajos de esta tabla sostienen la hipótesis H4 y las decisiones de estimación descritas más adelante.
+## Crédito agrícola y productividad
 
 ::: {.tabla-num}
 Tabla 7
 :::
 
 ::: {.tabla-titulo}
-Literatura sobre contexto social, enfoque espacial y estrategia metodológica
+Literatura sobre crédito agrícola y productividad (II)
 :::
 
-| N.º | Referencia bibliográfica | Aporte para el análisis del Zonal 7 |
+| N.º | Referencia bibliográfica | Aporte a la investigación |
 |:---|:--------------------------------------------|:--------------------------|
-| 40 | Schultz, T. W. (1964). *Transforming traditional agriculture*. Yale University Press. | Fundamenta el papel de la educación rural en la adopción de innovaciones y en la gestión de la unidad productiva. |
-| 41 | Anselin, L. (1988). *Spatial econometrics: Methods and models*. Kluwer Academic Publishers. | Proporciona el marco para el índice de Moran y los modelos de rezago o error espacial aplicados a cantones vecinos. |
-| 42 | Tobler, W. R. (1970). A computer movie simulating urban growth in the Detroit region. *Economic Geography, 46*(sup1), 234–240. | Origina la primera ley de la geografía: las unidades cercanas tienden a parecerse más, base de la hipótesis H4. |
-| 43 | Wooldridge, J. M. (2010). *Econometric analysis of cross section and panel data* (2.ª ed.). MIT Press. | Respalda la especificación del modelo de corte transversal y la interpretación de los coeficientes. |
-| 44 | Solow, R. M. (1956). A contribution to the theory of economic growth. *The Quarterly Journal of Economics, 70*(1), 65–94. | Marco teórico de la función de producción que vincula tierra, trabajo, capital y tecnología. |
+| 15 | Houensou, D. A., Goudjo, G. G., y Senou, M. M. (2021). Access to finance and difference in family farm productivity in Benin: Evidence from small farms. *Scientific African*, *13*, Article e00940. https://doi.org/10.1016/j.sciaf.2021.e00940 | Estudia el acceso al financiamiento y las diferencias de productividad entre pequeñas explotaciones familiares. |
+| 16 | Financial credit and cocoa productivity-enhancement agronomic practices in Ghana. (2025). *Scientific African*, *28*, Article e02691. https://doi.org/10.1016/j.sciaf.2025.e02691 | Estudia la relación entre el crédito financiero y la adopción de prácticas agronómicas orientadas a elevar la productividad del cacao. |
+| 17 | Impact of agricultural credit on coffee productivity in Kenya. (2024). *World Development Sustainability*, *5*, Article 100166. https://doi.org/10.1016/j.wds.2024.100166 | Evalúa el efecto de un programa de crédito agrícola sobre la productividad de pequeños productores de café. |
+| 18 | Impacts of multivalued interventions on maize farmers' welfare: Evidence from SIPMA development project in Ghana. (2024). *Heliyon*, Article e40325. https://doi.org/10.1016/j.heliyon.2024.e40325 | Analiza los efectos conjuntos del crédito, el acceso a mercados y la capacitación sobre el rendimiento del maíz y el ingreso agrícola. |
+| 19 | Demand and supply constraints of credit in smallholder farming: Evidence from Ethiopia and Tanzania. (2022). *World Development*, *159*, Article 106033. https://doi.org/10.1016/j.worlddev.2022.106033 | Examina las restricciones de oferta y demanda de crédito que enfrentan pequeños productores y sus diferencias entre hogares. |
+| 20 | Impact of credit access on farm performance: Does source of credit matter? (2023). *Heliyon*, *9*(9), Article e19720. https://doi.org/10.1016/j.heliyon.2023.e19720 | Compara el desempeño de las explotaciones según la fuente de financiamiento. |
+| 21 | Access to finance and difference in family farm productivity in Benin: Evidence from small farms. (2021). *Scientific African*, *13*, Article e00940. https://doi.org/10.1016/j.sciaf.2021.e00940 | Encuentra que el acceso al financiamiento se asocia con mayores niveles de productividad en pequeñas explotaciones familiares. |
+| 22 | Farm productivity under financial constraints in developing countries: Evidence from maize smallholder farmers in Burkina Faso. (2022). *Agricultural and Resource Economics Review*, *51*(2), 380–390. https://doi.org/10.1017/age.2022.8 | Analiza la relación entre restricciones financieras y productividad de pequeños productores de maíz. |
+| 23 | Impact of agricultural credit on coffee productivity in Kenya. (2024). *World Development Sustainability*, *5*, Article 100166. https://doi.org/10.1016/j.wds.2024.100166 | Es pertinente para examinar el financiamiento de productores de café y su productividad. |
+| 24 | Adoption of drought tolerant maize varieties and farmers' access to credit in Nigeria: Implications on productivity. (2023). *Sustainable Futures*, *6*, Article 100142. https://doi.org/10.1016/j.sftr.2023.100142 | Analiza cómo el acceso al crédito influye en la adopción de variedades de maíz tolerantes a la sequía y cómo esta adopción se relaciona con la productividad. |
 
-En conjunto, la literatura coincide en que el riego, el crédito y la vialidad importan, pero no en cuál pesa más ni en qué contexto. También coincide en que la escala cambia lo que se observa. De poco sirve, por ejemplo, hablar del Zonal 7 como un bloque homogéneo si dentro de él hay cantones con riego tecnificado y otros que dependen de la lluvia, con acceso amplio al financiamiento y con productores que nunca han recibido un préstamo. El análisis de los 39 cantones no busca repetir lo ya documentado a nivel nacional, sino preguntar si esas regularidades resisten cuando el territorio se mira de cerca, cantón por cantón.
+## Infraestructura vial y productividad agrícola
+
+::: {.tabla-num}
+Tabla 8
+:::
+
+::: {.tabla-titulo}
+Literatura sobre infraestructura vial y productividad agrícola (II)
+:::
+
+| N.º | Referencia bibliográfica | Aporte a la investigación |
+|:---|:--------------------------------------------|:--------------------------|
+| 25 | Tamene, S., y Megento, T. L. (2017). The effect of rural road transport infrastructure on smallholder farmers' agricultural productivity in Horro Guduru Wollega Zone, Western Ethiopia. *Acta Universitatis Carolinae, Geographica*, *52*(1), 89–99. https://doi.org/10.14712/23361980.2017.7 | Estudia cómo la distancia y el acceso a la infraestructura vial se relacionan con la productividad de pequeños agricultores. |
+| 26 | Rural roads, agricultural extension, and productivity. (2023). *Journal of Development Economics*, *162*, Article 103048. https://doi.org/10.1016/j.jdeveco.2023.103048 | Aborda la complementariedad entre caminos rurales, extensión agrícola y productividad. |
+| 27 | Gains from market integration: Welfare effects of new rural roads in Ethiopia. (2024). *Journal of Development Economics*, *168*, Article 103252. https://doi.org/10.1016/j.jdeveco.2024.103252 | Analiza los efectos de nuevas carreteras sobre la integración de mercados y el bienestar rural. |
+| 28 | Kiprono, P., y Matsumoto, T. (2018). Roads and farming: The effect of infrastructure improvement on agricultural intensification in South-Western Kenya. *Agrekon*, *57*(3–4), 198–220. https://doi.org/10.1080/03031853.2018.1518149 | Examina cómo la mejora de las carreteras se relaciona con la intensificación agrícola. |
+| 29 | Dercon, S., Gilligan, D. O., Hoddinott, J., y Woldehanna, T. (2009). The impact of agricultural extension and roads on poverty and consumption growth in fifteen Ethiopian villages. *American Journal of Agricultural Economics*, *91*(4), 1007–1021. https://doi.org/10.1111/j.1467-8276.2009.01325.x | Estudia conjuntamente la infraestructura vial y la extensión agrícola en el desarrollo rural. |
+| 30 | Fan, S., y Chan-Kang, C. (2005). *Road development, economic growth, and poverty reduction in China* (Research Report 138). International Food Policy Research Institute. | Complementa la discusión sobre infraestructura vial, crecimiento económico y reducción de pobreza. |
+| 31 | Jacoby, H. G. (2000). Access to markets and the benefits of rural roads. *The Economic Journal*, *110*(465), 713–737. https://doi.org/10.1111/1468-0297.00562 | Analiza los beneficios económicos del acceso a mercados mediante caminos rurales. |
+
+## Productividad total de los factores, inversión pública y brechas territoriales
+
+::: {.tabla-num}
+Tabla 9
+:::
+
+::: {.tabla-titulo}
+Literatura sobre productividad total de los factores, inversión pública y brechas territoriales
+:::
+
+| N.º | Referencia bibliográfica | Aporte a la investigación |
+|:---|:--------------------------------------------|:--------------------------|
+| 32 | Ma, Q., y Li, X. (2025). The impact of fiscal-financial synergistic support for agriculture on agricultural total factor productivity: Based on provincial panel data in China. *International Review of Economics & Finance*, *103*, Article 104556. https://doi.org/10.1016/j.iref.2025.104556 | Encuentra que el apoyo fiscal y financiero coordinado favorece la productividad total de los factores agrícolas. |
+| 33 | Li, J., y Yu, Y. (2025). Impact of government public data openness on agricultural total factor productivity. *International Review of Economics & Finance*, *104*, Article 104561. https://doi.org/10.1016/j.iref.2025.104561 | Analiza cómo la apertura de datos públicos puede contribuir a mejorar la productividad total de los factores agrícolas. |
+| 34 | The impact of place-based policy on agricultural green total factor productivity: Evidence from China. (2026). *Economic Analysis and Policy*, *89*, 287–305. https://doi.org/10.1016/j.eap.2025.12.007 | Evalúa el efecto de políticas territoriales sobre la productividad agrícola verde y destaca el papel de la infraestructura y las finanzas verdes. |
+| 35 | Examining foreign direct investment effects on agricultural productivity in Sub-Saharan African economies. (2025). *International Economics*, *184*, Article 100654. https://doi.org/10.1016/j.inteco.2025.100654 | Estudia la relación entre inversión extranjera directa y productividad total de los factores agrícolas en economías africanas. |
+| 36 | Li, T., Ormeño-Candelario, V., y Chen, X. (2026). Assessing agricultural green total factor productivity in Latin America. *Agribusiness*, *42*(2), 784–797. https://doi.org/10.1002/agr.22006 | Ofrece evidencia regional sobre la evolución de la productividad total de los factores agrícolas con consideración de impactos ambientales. |
+| 37 | Li, T., Ormeño-Candelario, V., y Chen, X. (2026). Assessing agricultural green total factor productivity in Latin America. *Agribusiness*, *42*(2), 784–797. https://doi.org/10.1002/agr.22006 | Introduce una perspectiva de productividad total de los factores con consideraciones ambientales. |
+| 38 | Productivity in the agricultural sector: A global outlook from a Latin American perspective. (2021). *International Journal of Agriculture and Natural Resources*, *48*(3). https://doi.org/10.7764/ijanr.v48i3.2341 | Compara la productividad total de los factores agrícolas entre países y considera infraestructura y variables macroeconómicas como posibles determinantes. |
+
+## Artículos fundamentales
+
+::: {.tabla-num}
+Tabla 10
+:::
+
+::: {.tabla-titulo}
+Artículos fundamentales
+:::
+
+| N.º | Referencia bibliográfica | Aporte a la investigación |
+|:---|:--------------------------------------------|:--------------------------|
+| 39 | Touch, V., Tan, D. K. Y., Cook, B. R., Liu, D. L., Cross, R., Tran, T. A., Utomo, A., Yous, S., Grunbuhel, C., y Cowie, A. (2024). Smallholder farmers' challenges and opportunities: Implications for agricultural production, environment and food security. *Journal of Environmental Management*, *370*, Article 122536. https://doi.org/10.1016/j.jenvman.2024.122536 | Presenta una visión integral de los factores que condicionan la producción, las estrategias de los pequeños agricultores y la seguridad alimentaria. |
+| 40 | Zaman, K. (2024). Total factor productivity, transitional dynamics and endogenous growth accounting for Latin America: Evidence from two centuries' data. *Economics of Transition and Institutional Change*, *32*(4), 1079–1103. https://doi.org/10.1111/ecot.12411 | Aporta un marco regional para comprender la productividad total de los factores, la innovación, la educación y los efectos de conocimiento en América Latina. |

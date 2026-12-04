@@ -177,979 +177,898 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="sección-1.-objetivo-1-ranking-provincial-de-productividad" class="level2">
-<h2 class="anchored" data-anchor-id="sección-1.-objetivo-1-ranking-provincial-de-productividad">Sección 1. Objetivo 1: ranking provincial de productividad</h2>
-<div class="figura-num">
-<p><strong>Figura 1</strong></p>
-</div>
-<div class="figura-titulo">
-<p><em>Ranking provincial de la productividad agrícola (USD por hectárea cosechada)</em></p>
-</div>
 <div class="cell">
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="05-empirica_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid figure-img" width="672"></p>
-</figure>
+<div class="cell-output cell-output-stdout">
+<pre><code> [1] TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE</code></pre>
 </div>
+</div>
+<section id="construcción-y-cobertura-del-panel" class="level2">
+<h2 class="anchored" data-anchor-id="construcción-y-cobertura-del-panel">1. Construcción y cobertura del panel</h2>
+<p>El análisis empírico utiliza un panel provincial-anual para las 23 provincias continentales del Ecuador, 2022–2025. La unidad de observación es provincia-año y el panel contiene 92 observaciones. Se excluyen Galápagos y las zonas no delimitadas.</p>
+<p>La productividad se calcula como el valor bruto de la producción agrícola dividido para la superficie cosechada. La variable principal usa únicamente cultivos con precio y la cota inferior usa toda la superficie cosechada. El riego se mide como la proporción de la superficie plantada que fue regada. El crédito corresponde a la suma de crédito público y privado del sector agrícola. La pobreza, la escolaridad y la población rural provienen de la ENEMDU. La densidad vial combina la red vial del Ministerio de Transporte y Obras Públicas con el área provincial.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Nota metodológica
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Productividad principal:</strong> valor de cultivos valorados / superficie cosechada de esos cultivos.</li>
+<li><strong>Cota inferior:</strong> valor de cultivos valorados / superficie cosechada total.</li>
+<li><strong>Riego:</strong> superficie regada / superficie plantada ESPAC. La versión SUNAC se usa solo como sensibilidad.</li>
+<li><strong>Precios:</strong> promedio provincial-año; si falta, se usa el promedio nacional o el año más cercano.</li>
+<li><strong>Cultivos sin precio:</strong> se excluyen del cálculo principal y se reportan por separado.</li>
+<li><strong>Vías:</strong> 2022–2024 usan el archivo 2024; 2025 es una aproximación con la red 2024.</li>
+</ul>
 </div>
 </div>
 </section>
-<section id="sección-2.-objetivo-2-acceso-a-riego-crédito-y-vías" class="level2">
-<h2 class="anchored" data-anchor-id="sección-2.-objetivo-2-acceso-a-riego-crédito-y-vías">Sección 2. Objetivo 2: acceso a riego, crédito y vías</h2>
-<div class="figura-num">
-<p><strong>Figura 2</strong></p>
-</div>
-<div class="figura-titulo">
-<p><em>Acceso a riego, crédito e infraestructura vial por provincia</em></p>
-</div>
-<div class="cell">
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="05-empirica_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid figure-img" width="672"></p>
-</figure>
-</div>
-</div>
-</div>
-</section>
-<section id="sección-3.-objetivo-3-pobreza-y-escolaridad-rural-junto-a-la-productividad" class="level2">
-<h2 class="anchored" data-anchor-id="sección-3.-objetivo-3-pobreza-y-escolaridad-rural-junto-a-la-productividad">Sección 3. Objetivo 3: pobreza y escolaridad rural junto a la productividad</h2>
-<div class="figura-num">
-<p><strong>Figura 3</strong></p>
-</div>
-<div class="figura-titulo">
-<p><em>Pobreza y escolaridad rural junto a la productividad provincial</em></p>
-</div>
-<div class="cell">
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="05-empirica_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid figure-img" width="672"></p>
-</figure>
-</div>
-</div>
-</div>
-</section>
-<section id="sección-4.-objetivo-4-intensidad-de-la-asociación-con-la-productividad" class="level2">
-<h2 class="anchored" data-anchor-id="sección-4.-objetivo-4-intensidad-de-la-asociación-con-la-productividad">Sección 4. Objetivo 4: intensidad de la asociación con la productividad</h2>
-<div class="figura-num">
-<p><strong>Figura 4</strong></p>
-</div>
-<div class="figura-titulo">
-<p><em>Intensidad de la asociación de los determinantes con la productividad</em></p>
-</div>
-<div class="cell">
-<div class="cell-output-display">
-<div>
-<figure class="figure">
-<p><img src="05-empirica_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid figure-img" width="672"></p>
-</figure>
-</div>
-</div>
-</div>
-</section>
-<section id="tablas-de-resultados-por-objetivo" class="level2">
-<h2 class="anchored" data-anchor-id="tablas-de-resultados-por-objetivo">Tablas de resultados por objetivo</h2>
+<section id="resultados-nacionales" class="level2">
+<h2 class="anchored" data-anchor-id="resultados-nacionales">2. Resultados nacionales</h2>
 <div class="tabla-num">
 <p><strong>Tabla 1</strong></p>
 </div>
 <div class="tabla-titulo">
-<p><em>Distribución de la productividad agrícola por provincia y región natural</em></p>
+<p><em>Resumen nacional de productividad, cobertura, riego, crédito y vías, 2022–2025</em></p>
 </div>
-<p><em>Panel A. Provincias de mayor y menor productividad (USD por hectárea cosechada, 2025). Mediana provincial: 4327 USD/ha</em></p>
-<table class="caption-top table">
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 19%">
-<col style="width: 8%">
+<col style="width: 3%">
 <col style="width: 16%">
-<col style="width: 8%">
-<col style="width: 22%">
-<col style="width: 22%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Grupo</th>
-<th style="text-align: left;">Posición</th>
-<th style="text-align: left;">Provincia</th>
-<th style="text-align: left;">Región</th>
-<th style="text-align: left;">Productividad (USD/ha)</th>
-<th style="text-align: left;">Índice (mediana = 100)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Mayor productividad</td>
-<td style="text-align: left;">1</td>
-<td style="text-align: left;">Pichincha</td>
-<td style="text-align: left;">Sierra</td>
-<td style="text-align: left;">20384</td>
-<td style="text-align: left;">471</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Mayor productividad</td>
-<td style="text-align: left;">2</td>
-<td style="text-align: left;">Cotopaxi</td>
-<td style="text-align: left;">Sierra</td>
-<td style="text-align: left;">15389</td>
-<td style="text-align: left;">356</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Mayor productividad</td>
-<td style="text-align: left;">3</td>
-<td style="text-align: left;">El Oro</td>
-<td style="text-align: left;">Costa</td>
-<td style="text-align: left;">12949</td>
-<td style="text-align: left;">299</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Mayor productividad</td>
-<td style="text-align: left;">4</td>
-<td style="text-align: left;">Imbabura</td>
-<td style="text-align: left;">Sierra</td>
-<td style="text-align: left;">7218</td>
-<td style="text-align: left;">167</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Mayor productividad</td>
-<td style="text-align: left;">5</td>
-<td style="text-align: left;">Cañar</td>
-<td style="text-align: left;">Sierra</td>
-<td style="text-align: left;">7176</td>
-<td style="text-align: left;">166</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Menor productividad</td>
-<td style="text-align: left;">23</td>
-<td style="text-align: left;">Zamora Chinchipe</td>
-<td style="text-align: left;">Amazonía</td>
-<td style="text-align: left;">1805</td>
-<td style="text-align: left;">42</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Menor productividad</td>
-<td style="text-align: left;">22</td>
-<td style="text-align: left;">Loja</td>
-<td style="text-align: left;">Sierra</td>
-<td style="text-align: left;">1899</td>
-<td style="text-align: left;">44</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Menor productividad</td>
-<td style="text-align: left;">21</td>
-<td style="text-align: left;">Morona Santiago</td>
-<td style="text-align: left;">Amazonía</td>
-<td style="text-align: left;">2131</td>
-<td style="text-align: left;">49</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Menor productividad</td>
-<td style="text-align: left;">20</td>
-<td style="text-align: left;">Chimborazo</td>
-<td style="text-align: left;">Sierra</td>
-<td style="text-align: left;">2623</td>
-<td style="text-align: left;">61</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Menor productividad</td>
-<td style="text-align: left;">19</td>
-<td style="text-align: left;">Bolívar</td>
-<td style="text-align: left;">Sierra</td>
-<td style="text-align: left;">2693</td>
-<td style="text-align: left;">62</td>
-</tr>
-</tbody>
-</table>
-<p><em>Panel B. Distribución de la productividad por región natural (USD por hectárea)</em></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 8%">
-<col style="width: 2%">
-<col style="width: 7%">
-<col style="width: 16%">
-<col style="width: 6%">
-<col style="width: 6%">
-<col style="width: 13%">
-<col style="width: 6%">
 <col style="width: 15%">
-<col style="width: 16%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Región</th>
-<th style="text-align: left;">n</th>
-<th style="text-align: left;">Mediana</th>
-<th style="text-align: left;">Media geométrica</th>
-<th style="text-align: left;">Mínimo</th>
-<th style="text-align: left;">Máximo</th>
-<th style="text-align: left;">Razón máx/mín</th>
-<th style="text-align: left;">CV (%)</th>
-<th style="text-align: left;">Provincia mayor</th>
-<th style="text-align: left;">Provincia menor</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Costa</td>
-<td style="text-align: left;">7</td>
-<td style="text-align: left;">5220</td>
-<td style="text-align: left;">5278</td>
-<td style="text-align: left;">2815</td>
-<td style="text-align: left;">12949</td>
-<td style="text-align: left;">4,6</td>
-<td style="text-align: left;">56,3</td>
-<td style="text-align: left;">El Oro</td>
-<td style="text-align: left;">Manabí</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Sierra</td>
-<td style="text-align: left;">10</td>
-<td style="text-align: left;">5135</td>
-<td style="text-align: left;">5377</td>
-<td style="text-align: left;">1899</td>
-<td style="text-align: left;">20384</td>
-<td style="text-align: left;">10,7</td>
-<td style="text-align: left;">85,4</td>
-<td style="text-align: left;">Pichincha</td>
-<td style="text-align: left;">Loja</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Amazonía</td>
-<td style="text-align: left;">6</td>
-<td style="text-align: left;">2902</td>
-<td style="text-align: left;">2878</td>
-<td style="text-align: left;">1805</td>
-<td style="text-align: left;">4327</td>
-<td style="text-align: left;">2,4</td>
-<td style="text-align: left;">33,4</td>
-<td style="text-align: left;">Napo</td>
-<td style="text-align: left;">Zamora Chinchipe</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Total</td>
-<td style="text-align: left;">23</td>
-<td style="text-align: left;">4327</td>
-<td style="text-align: left;">4542</td>
-<td style="text-align: left;">1805</td>
-<td style="text-align: left;">20384</td>
-<td style="text-align: left;">11,3</td>
-<td style="text-align: left;">81,2</td>
-<td style="text-align: left;">Pichincha</td>
-<td style="text-align: left;">Zamora Chinchipe</td>
-</tr>
-</tbody>
-</table>
-<p><em>Panel C. ANOVA de un factor: log10 de la productividad según región natural</em></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 27%">
-<col style="width: 17%">
-<col style="width: 2%">
-<col style="width: 14%">
-<col style="width: 4%">
+<col style="width: 20%">
 <col style="width: 7%">
-<col style="width: 25%">
+<col style="width: 16%">
+<col style="width: 19%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Fuente</th>
-<th style="text-align: left;">Suma de cuadrados</th>
-<th style="text-align: left;">gl</th>
-<th style="text-align: left;">Cuadrado medio</th>
-<th style="text-align: left;">F</th>
-<th style="text-align: left;">p-valor</th>
-<th style="text-align: left;">η² (proporción explicada)</th>
+<th style="text-align: left;">Año</th>
+<th style="text-align: right;">Productividad (USD/ha)</th>
+<th style="text-align: right;">Cobertura de área (%)</th>
+<th style="text-align: right;">Cobertura de producción (%)</th>
+<th style="text-align: right;">Riego (%)</th>
+<th style="text-align: right;">Crédito (millones USD)</th>
+<th style="text-align: right;">Densidad vial (km/100 km²)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Entre regiones</td>
-<td style="text-align: left;">0,319</td>
-<td style="text-align: left;">2</td>
-<td style="text-align: left;">0,160</td>
-<td style="text-align: left;">2,33</td>
-<td style="text-align: left;">0,123</td>
-<td style="text-align: left;">0,19</td>
+<td style="text-align: left;">2022</td>
+<td style="text-align: right;">2.791</td>
+<td style="text-align: right;">94,9</td>
+<td style="text-align: right;">96,8</td>
+<td style="text-align: right;">40,2</td>
+<td style="text-align: right;">1.709,7</td>
+<td style="text-align: right;">4,15</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Dentro de regiones (residuo)</td>
-<td style="text-align: left;">1,367</td>
-<td style="text-align: left;">20</td>
-<td style="text-align: left;">0,068</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">2023</td>
+<td style="text-align: right;">3.148</td>
+<td style="text-align: right;">94,1</td>
+<td style="text-align: right;">96,8</td>
+<td style="text-align: right;">37,7</td>
+<td style="text-align: right;">1.540,7</td>
+<td style="text-align: right;">4,18</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Total</td>
-<td style="text-align: left;">1,687</td>
-<td style="text-align: left;">22</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">2024</td>
+<td style="text-align: right;">4.302</td>
+<td style="text-align: right;">95,0</td>
+<td style="text-align: right;">96,3</td>
+<td style="text-align: right;">42,9</td>
+<td style="text-align: right;">1.455,8</td>
+<td style="text-align: right;">3,97</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2025</td>
+<td style="text-align: right;">5.012</td>
+<td style="text-align: right;">94,6</td>
+<td style="text-align: right;">96,6</td>
+<td style="text-align: right;">41,8</td>
+<td style="text-align: right;">1.893,6</td>
+<td style="text-align: right;">3,97</td>
 </tr>
 </tbody>
 </table>
-<p><em>Panel D. Supuestos, pruebas de robustez y comparaciones por pares entre regiones</em></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 30%">
-<col style="width: 40%">
-<col style="width: 5%">
-<col style="width: 23%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Prueba o comparación</th>
-<th style="text-align: left;">Resultado</th>
-<th style="text-align: left;">p-valor</th>
-<th style="text-align: left;">Lectura</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">ANOVA de Welch (varianzas distintas)</td>
-<td style="text-align: left;">F = 4,42</td>
-<td style="text-align: left;">0,034</td>
-<td style="text-align: left;">Hay diferencias entre regiones</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Kruskal-Wallis (sin supuesto de normalidad)</td>
-<td style="text-align: left;">χ² = 4,48</td>
-<td style="text-align: left;">0,106</td>
-<td style="text-align: left;">Sin diferencias significativas</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Shapiro-Wilk de los residuos (normalidad)</td>
-<td style="text-align: left;">W = 0,961</td>
-<td style="text-align: left;">0,480</td>
-<td style="text-align: left;">Residuos aproximadamente normales</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Fligner-Killeen (igualdad de varianzas)</td>
-<td style="text-align: left;">χ² = 3,28</td>
-<td style="text-align: left;">0,194</td>
-<td style="text-align: left;">Varianzas homogéneas</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Tukey: Sierra-Costa</td>
-<td style="text-align: left;">razón de medias geométricas = 1,02 (IC 95 %: 0,48 a 2,16)</td>
-<td style="text-align: left;">0,998</td>
-<td style="text-align: left;">Sin diferencia significativa</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Tukey: Amazonía-Costa</td>
-<td style="text-align: left;">razón de medias geométricas = 0,55 (IC 95 %: 0,23 a 1,27)</td>
-<td style="text-align: left;">0,192</td>
-<td style="text-align: left;">Sin diferencia significativa</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Tukey: Amazonía-Sierra</td>
-<td style="text-align: left;">razón de medias geométricas = 0,54 (IC 95 %: 0,24 a 1,18)</td>
-<td style="text-align: left;">0,135</td>
-<td style="text-align: left;">Sin diferencia significativa</td>
-</tr>
-</tbody>
-</table>
+</div>
+</div>
+<p>La productividad nacional calculada con cultivos valorados pasó de 2.791 USD/ha en 2022 a 5.012 USD/ha en 2025. La cobertura de área valorada se mantuvo alrededor de 94 % y la de producción alrededor de 96 %, de modo que la comparación interanual no está dominada por cambios en la cobertura de precios. El riego se mantuvo entre 37,7 % y 42,9 % de la superficie plantada.</p>
+<div class="figura-num">
+<p><strong>Figura 1</strong></p>
+</div>
+<div class="figura-titulo">
+<p><em>Evolución de los promedios provinciales, 2022–2025</em></p>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div id="fig-evolucion" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" width="100%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-evolucion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/panel/mapas/evolucion_promedios_2022_2025.png" id="fig-evolucion" class="img-fluid quarto-figure quarto-figure-center anchored figure-img" style="width:100.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-evolucion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;6.1
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="distribución-provincial-de-la-productividad" class="level2">
+<h2 class="anchored" data-anchor-id="distribución-provincial-de-la-productividad">3. Distribución provincial de la productividad</h2>
+<div class="figura-num">
+<p><strong>Figura 2</strong></p>
+</div>
+<div class="figura-titulo">
+<p><em>Productividad agrícola provincial, 2025 (USD por hectárea cosechada)</em></p>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div id="fig-mapa-productividad" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" width="85%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-mapa-productividad-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/panel/mapas/mapa_productividad_usd_ha_2025.png" id="fig-mapa-productividad" class="img-fluid quarto-figure quarto-figure-center anchored figure-img" style="width:85.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-mapa-productividad-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;6.2
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>La productividad presenta una fuerte heterogeneidad territorial. Santa Elena, El Oro y Cañar registran los valores más altos, mientras que las provincias amazónicas y varias provincias de la Sierra muestran los valores más bajos. Estas diferencias son descriptivas y no deben interpretarse como relaciones causales.</p>
 <div class="tabla-num">
 <p><strong>Tabla 2</strong></p>
 </div>
 <div class="tabla-titulo">
-<p><em>Acceso a riego, crédito e infraestructura vial por provincia</em></p>
+<p><em>Ranking provincial de productividad y determinantes seleccionados, 2025</em></p>
 </div>
-<p><em>Panel A. Estadísticos descriptivos del acceso a riego, crédito y vías (23 provincias, 2025)</em></p>
-<table class="caption-top table">
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 27%">
-<col style="width: 2%">
 <col style="width: 5%">
-<col style="width: 6%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 14%">
-<col style="width: 14%">
 <col style="width: 19%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Indicador</th>
-<th style="text-align: left;">n</th>
-<th style="text-align: left;">Media</th>
-<th style="text-align: left;">Mediana</th>
-<th style="text-align: left;">DE</th>
-<th style="text-align: left;">CV (%)</th>
-<th style="text-align: left;">Mínimo (provincia)</th>
-<th style="text-align: left;">Máximo (provincia)</th>
-<th style="text-align: left;">Provincias con valor cero</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Riego (% de la superficie cosechada)</td>
-<td style="text-align: left;">23</td>
-<td style="text-align: left;">32,2</td>
-<td style="text-align: left;">32,0</td>
-<td style="text-align: left;">30,7</td>
-<td style="text-align: left;">95</td>
-<td style="text-align: left;">0,0 (Napo)</td>
-<td style="text-align: left;">91,3 (El Oro)</td>
-<td style="text-align: left;">3</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Crédito agrícola (USD/ha)</td>
-<td style="text-align: left;">23</td>
-<td style="text-align: left;">1597,7</td>
-<td style="text-align: left;">632,9</td>
-<td style="text-align: left;">2203,6</td>
-<td style="text-align: left;">138</td>
-<td style="text-align: left;">129,9 (Esmeraldas)</td>
-<td style="text-align: left;">9296,5 (Pichincha)</td>
-<td style="text-align: left;">0</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Vías, total (km/100 km²)</td>
-<td style="text-align: left;">23</td>
-<td style="text-align: left;">5,1</td>
-<td style="text-align: left;">5,4</td>
-<td style="text-align: left;">2,3</td>
-<td style="text-align: left;">45</td>
-<td style="text-align: left;">0,5 (Pastaza)</td>
-<td style="text-align: left;">9,6 (Cañar)</td>
-<td style="text-align: left;">0</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Vías arteriales (km/100 km²)</td>
-<td style="text-align: left;">23</td>
-<td style="text-align: left;">2,9</td>
-<td style="text-align: left;">2,9</td>
-<td style="text-align: left;">1,3</td>
-<td style="text-align: left;">44</td>
-<td style="text-align: left;">0,5 (Pastaza)</td>
-<td style="text-align: left;">5,5 (Cañar)</td>
-<td style="text-align: left;">0</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Vías colectoras (km/100 km²)</td>
-<td style="text-align: left;">23</td>
-<td style="text-align: left;">2,2</td>
-<td style="text-align: left;">1,7</td>
-<td style="text-align: left;">2,0</td>
-<td style="text-align: left;">90</td>
-<td style="text-align: left;">0,0 (Pastaza)</td>
-<td style="text-align: left;">6,7 (Bolívar)</td>
-<td style="text-align: left;">2</td>
-</tr>
-</tbody>
-</table>
-<p><em>Panel B. Mediana de cada indicador por región natural y prueba de diferencias entre regiones</em></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 12%">
-<col style="width: 13%">
+<col style="width: 14%">
+<col style="width: 6%">
+<col style="width: 10%">
+<col style="width: 11%">
 <col style="width: 15%">
-<col style="width: 18%">
-<col style="width: 7%">
+<col style="width: 16%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Indicador</th>
-<th style="text-align: left;">Mediana Costa</th>
-<th style="text-align: left;">Mediana Sierra</th>
-<th style="text-align: left;">Mediana Amazonía</th>
-<th style="text-align: left;">Kruskal-Wallis (χ²)</th>
-<th style="text-align: left;">p-valor</th>
+<th style="text-align: right;">Posición</th>
+<th style="text-align: left;">Provincia</th>
+<th style="text-align: right;">Productividad (USD/ha)</th>
+<th style="text-align: right;">Riego (%)</th>
+<th style="text-align: right;">Crédito (USD/ha)</th>
+<th style="text-align: right;">Pobreza rural (%)</th>
+<th style="text-align: right;">Escolaridad rural (años)</th>
+<th style="text-align: right;">Densidad vial (km/100 km²)</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Riego (% de la superficie cosechada)</td>
-<td style="text-align: left;">53,2</td>
-<td style="text-align: left;">37,5</td>
-<td style="text-align: left;">0,0</td>
-<td style="text-align: left;">12,78</td>
-<td style="text-align: left;">0,002</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">Santa Elena</td>
+<td style="text-align: right;">19.280</td>
+<td style="text-align: right;">73,2</td>
+<td style="text-align: right;">522</td>
+<td style="text-align: right;">41,9</td>
+<td style="text-align: right;">6,8</td>
+<td style="text-align: right;">4,66</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Crédito agrícola (USD/ha)</td>
-<td style="text-align: left;">395,9</td>
-<td style="text-align: left;">2107,1</td>
-<td style="text-align: left;">333,5</td>
-<td style="text-align: left;">10,20</td>
-<td style="text-align: left;">0,006</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">El Oro</td>
+<td style="text-align: right;">13.048</td>
+<td style="text-align: right;">88,2</td>
+<td style="text-align: right;">1.993</td>
+<td style="text-align: right;">23,2</td>
+<td style="text-align: right;">8,4</td>
+<td style="text-align: right;">4,37</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Vías, total (km/100 km²)</td>
-<td style="text-align: left;">5,4</td>
-<td style="text-align: left;">7,0</td>
-<td style="text-align: left;">2,6</td>
-<td style="text-align: left;">15,19</td>
-<td style="text-align: left;">&lt;0,001</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">Cañar</td>
+<td style="text-align: right;">7.152</td>
+<td style="text-align: right;">79,8</td>
+<td style="text-align: right;">436</td>
+<td style="text-align: right;">17,0</td>
+<td style="text-align: right;">7,2</td>
+<td style="text-align: right;">9,59</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Vías arteriales (km/100 km²)</td>
-<td style="text-align: left;">3,3</td>
-<td style="text-align: left;">3,2</td>
-<td style="text-align: left;">2,2</td>
-<td style="text-align: left;">8,76</td>
-<td style="text-align: left;">0,013</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">Santo Domingo de los Tsáchilas</td>
+<td style="text-align: right;">6.244</td>
+<td style="text-align: right;">7,0</td>
+<td style="text-align: right;">622</td>
+<td style="text-align: right;">21,1</td>
+<td style="text-align: right;">7,5</td>
+<td style="text-align: right;">6,00</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Vías colectoras (km/100 km²)</td>
-<td style="text-align: left;">1,4</td>
-<td style="text-align: left;">3,6</td>
-<td style="text-align: left;">0,7</td>
-<td style="text-align: left;">10,08</td>
-<td style="text-align: left;">0,006</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">Los Ríos</td>
+<td style="text-align: right;">6.085</td>
+<td style="text-align: right;">53,5</td>
+<td style="text-align: right;">606</td>
+<td style="text-align: right;">24,6</td>
+<td style="text-align: right;">6,7</td>
+<td style="text-align: right;">5,41</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">Cotopaxi</td>
+<td style="text-align: right;">5.713</td>
+<td style="text-align: right;">29,4</td>
+<td style="text-align: right;">2.099</td>
+<td style="text-align: right;">26,9</td>
+<td style="text-align: right;">7,3</td>
+<td style="text-align: right;">3,85</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td style="text-align: left;">Guayas</td>
+<td style="text-align: right;">5.333</td>
+<td style="text-align: right;">77,7</td>
+<td style="text-align: right;">1.418</td>
+<td style="text-align: right;">30,0</td>
+<td style="text-align: right;">6,6</td>
+<td style="text-align: right;">5,38</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">Tungurahua</td>
+<td style="text-align: right;">5.172</td>
+<td style="text-align: right;">59,5</td>
+<td style="text-align: right;">7.336</td>
+<td style="text-align: right;">13,1</td>
+<td style="text-align: right;">7,6</td>
+<td style="text-align: right;">5,61</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">9</td>
+<td style="text-align: left;">Carchi</td>
+<td style="text-align: right;">4.731</td>
+<td style="text-align: right;">50,7</td>
+<td style="text-align: right;">2.627</td>
+<td style="text-align: right;">56,1</td>
+<td style="text-align: right;">6,8</td>
+<td style="text-align: right;">8,46</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">Napo</td>
+<td style="text-align: right;">4.365</td>
+<td style="text-align: right;">0,0</td>
+<td style="text-align: right;">306</td>
+<td style="text-align: right;">63,2</td>
+<td style="text-align: right;">8,1</td>
+<td style="text-align: right;">3,18</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">Imbabura</td>
+<td style="text-align: right;">3.768</td>
+<td style="text-align: right;">36,6</td>
+<td style="text-align: right;">1.698</td>
+<td style="text-align: right;">45,3</td>
+<td style="text-align: right;">5,9</td>
+<td style="text-align: right;">7,29</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">12</td>
+<td style="text-align: left;">Esmeraldas</td>
+<td style="text-align: right;">3.743</td>
+<td style="text-align: right;">0,9</td>
+<td style="text-align: right;">109</td>
+<td style="text-align: right;">48,6</td>
+<td style="text-align: right;">7,3</td>
+<td style="text-align: right;">3,31</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">13</td>
+<td style="text-align: left;">Pastaza</td>
+<td style="text-align: right;">3.536</td>
+<td style="text-align: right;">0,0</td>
+<td style="text-align: right;">427</td>
+<td style="text-align: right;">42,7</td>
+<td style="text-align: right;">9,5</td>
+<td style="text-align: right;">0,46</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">Azuay</td>
+<td style="text-align: right;">3.407</td>
+<td style="text-align: right;">35,8</td>
+<td style="text-align: right;">3.817</td>
+<td style="text-align: right;">19,4</td>
+<td style="text-align: right;">7,2</td>
+<td style="text-align: right;">6,38</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">15</td>
+<td style="text-align: left;">Orellana</td>
+<td style="text-align: right;">2.955</td>
+<td style="text-align: right;">0,0</td>
+<td style="text-align: right;">208</td>
+<td style="text-align: right;">49,6</td>
+<td style="text-align: right;">7,9</td>
+<td style="text-align: right;">1,23</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">16</td>
+<td style="text-align: left;">Manabí</td>
+<td style="text-align: right;">2.845</td>
+<td style="text-align: right;">12,5</td>
+<td style="text-align: right;">384</td>
+<td style="text-align: right;">37,5</td>
+<td style="text-align: right;">6,0</td>
+<td style="text-align: right;">6,29</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">17</td>
+<td style="text-align: left;">Pichincha</td>
+<td style="text-align: right;">2.817</td>
+<td style="text-align: right;">11,5</td>
+<td style="text-align: right;">8.842</td>
+<td style="text-align: right;">14,2</td>
+<td style="text-align: right;">7,6</td>
+<td style="text-align: right;">5,03</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">18</td>
+<td style="text-align: left;">Sucumbíos</td>
+<td style="text-align: right;">2.781</td>
+<td style="text-align: right;">0,0</td>
+<td style="text-align: right;">152</td>
+<td style="text-align: right;">57,1</td>
+<td style="text-align: right;">8,7</td>
+<td style="text-align: right;">3,36</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">19</td>
+<td style="text-align: left;">Bolívar</td>
+<td style="text-align: right;">2.756</td>
+<td style="text-align: right;">17,2</td>
+<td style="text-align: right;">1.711</td>
+<td style="text-align: right;">33,4</td>
+<td style="text-align: right;">6,5</td>
+<td style="text-align: right;">7,50</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">20</td>
+<td style="text-align: left;">Chimborazo</td>
+<td style="text-align: right;">2.529</td>
+<td style="text-align: right;">47,0</td>
+<td style="text-align: right;">2.096</td>
+<td style="text-align: right;">36,8</td>
+<td style="text-align: right;">6,4</td>
+<td style="text-align: right;">7,71</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">21</td>
+<td style="text-align: left;">Morona Santiago</td>
+<td style="text-align: right;">2.208</td>
+<td style="text-align: right;">0,7</td>
+<td style="text-align: right;">235</td>
+<td style="text-align: right;">76,8</td>
+<td style="text-align: right;">8,1</td>
+<td style="text-align: right;">2,56</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">22</td>
+<td style="text-align: left;">Zamora Chinchipe</td>
+<td style="text-align: right;">2.069</td>
+<td style="text-align: right;">0,3</td>
+<td style="text-align: right;">942</td>
+<td style="text-align: right;">32,3</td>
+<td style="text-align: right;">8,5</td>
+<td style="text-align: right;">2,63</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">23</td>
+<td style="text-align: left;">Loja</td>
+<td style="text-align: right;">1.891</td>
+<td style="text-align: right;">30,1</td>
+<td style="text-align: right;">1.494</td>
+<td style="text-align: right;">47,8</td>
+<td style="text-align: right;">7,3</td>
+<td style="text-align: right;">6,70</td>
 </tr>
 </tbody>
 </table>
+</div>
+</div>
+</section>
+<section id="riego-crédito-e-infraestructura-vial" class="level2">
+<h2 class="anchored" data-anchor-id="riego-crédito-e-infraestructura-vial">4. Riego, crédito e infraestructura vial</h2>
+<div class="figura-num">
+<p><strong>Figura 3</strong></p>
+</div>
+<div class="figura-titulo">
+<p><em>Superficie plantada regada por provincia, 2025 (%)</em></p>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div id="fig-mapa-riego" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" width="85%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-mapa-riego-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/panel/mapas/mapa_riego_pct_2025.png" id="fig-mapa-riego" class="img-fluid quarto-figure quarto-figure-center anchored figure-img" style="width:85.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-mapa-riego-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;6.3
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>El riego se concentra en las provincias de la Costa y en algunos valles de la Sierra. Guayas, El Oro, Santa Elena y Cañar presentan los porcentajes más altos. En la Amazonía, la mayor parte de la superficie plantada no cuenta con riego. La versión SUNAC debe leerse con cautela porque la superficie física puede ser menor que la superficie de ciclos de cultivo.</p>
+<div class="figura-num">
+<p><strong>Figura 4</strong></p>
+</div>
+<div class="figura-titulo">
+<p><em>Crédito agrícola por hectárea, 2025 (USD/ha)</em></p>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div id="fig-mapa-credito" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" width="85%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-mapa-credito-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/panel/mapas/mapa_credito_agricola_usd_ha_2025.png" id="fig-mapa-credito" class="img-fluid quarto-figure quarto-figure-center anchored figure-img" style="width:85.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-mapa-credito-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;6.4
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>El crédito agrícola por hectárea es más alto en Pichincha, Tungurahua, Azuay y Carchi. La distribución es asimétrica: pocas provincias concentran una parte importante del financiamiento agropecuario. La intensidad se calcula con la superficie agrícola SUNAC; en la tabla de resultados también se reporta la versión por hectárea cosechada.</p>
+<div class="figura-num">
+<p><strong>Figura 5</strong></p>
+</div>
+<div class="figura-titulo">
+<p><em>Densidad vial por provincia, 2025 (km por 100 km²)</em></p>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div id="fig-mapa-vias" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" width="85%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-mapa-vias-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/panel/mapas/mapa_densidad_vial_km_100km2_2025.png" id="fig-mapa-vias" class="img-fluid quarto-figure quarto-figure-center anchored figure-img" style="width:85.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-mapa-vias-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;6.5
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Las provincias de la Sierra y del centro del país presentan una mayor densidad vial, mientras que las provincias amazónicas y algunas provincias de la Costa muestran una menor densidad. La red vial de 2025 se aproxima con el archivo de 2024.</p>
+</section>
+<section id="pobreza-y-escolaridad-rural" class="level2">
+<h2 class="anchored" data-anchor-id="pobreza-y-escolaridad-rural">5. Pobreza y escolaridad rural</h2>
+<div class="figura-num">
+<p><strong>Figura 6</strong></p>
+</div>
+<div class="figura-titulo">
+<p><em>Pobreza rural por provincia, 2025 (%)</em></p>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div id="fig-mapa-pobreza" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" width="85%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-mapa-pobreza-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/panel/mapas/mapa_pobreza_rural_2025.png" id="fig-mapa-pobreza" class="img-fluid quarto-figure quarto-figure-center anchored figure-img" style="width:85.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-mapa-pobreza-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;6.6
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="figura-num">
+<p><strong>Figura 7</strong></p>
+</div>
+<div class="figura-titulo">
+<p><em>Escolaridad rural por provincia, 2025 (años de estudio)</em></p>
+</div>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div id="fig-mapa-escolaridad" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" width="85%">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-mapa-escolaridad-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/panel/mapas/mapa_escolaridad_rural_2025.png" id="fig-mapa-escolaridad" class="img-fluid quarto-figure quarto-figure-center anchored figure-img" style="width:85.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig quarto-uncaptioned" id="fig-mapa-escolaridad-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figura&nbsp;6.7
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>La pobreza rural se concentra en la Amazonía y en algunas provincias de la Sierra. La escolaridad rural presenta un rango estrecho, con los valores más bajos en Imbabura, Manabí y Chimborazo. La asociación con la productividad es negativa para la pobreza y positiva para la escolaridad, pero el análisis es descriptivo y no identifica efectos causales.</p>
+</section>
+<section id="estadísticos-descriptivos-y-cobertura-de-precios" class="level2">
+<h2 class="anchored" data-anchor-id="estadísticos-descriptivos-y-cobertura-de-precios">6. Estadísticos descriptivos y cobertura de precios</h2>
 <div class="tabla-num">
 <p><strong>Tabla 3</strong></p>
 </div>
 <div class="tabla-titulo">
-<p><em>Pobreza y escolaridad rural según desempeño productivo y región natural</em></p>
+<p><em>Estadísticos descriptivos de las variables del panel, 2022–2025</em></p>
 </div>
-<p><em>Panel A. Estadísticos descriptivos de la pobreza y la escolaridad rural (23 provincias, 2025)</em></p>
-<table class="caption-top table">
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 26%">
+<col style="width: 34%">
 <col style="width: 3%">
-<col style="width: 6%">
-<col style="width: 8%">
-<col style="width: 5%">
-<col style="width: 7%">
-<col style="width: 19%">
-<col style="width: 23%">
+<col style="width: 10%">
+<col style="width: 21%">
+<col style="width: 9%">
+<col style="width: 10%">
+<col style="width: 10%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Variable</th>
-<th style="text-align: left;">n</th>
-<th style="text-align: left;">Media</th>
-<th style="text-align: left;">Mediana</th>
-<th style="text-align: left;">DE</th>
-<th style="text-align: left;">CV (%)</th>
-<th style="text-align: left;">Mínimo (provincia)</th>
-<th style="text-align: left;">Máximo (provincia)</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">Media</th>
+<th style="text-align: right;">Desviación estándar</th>
+<th style="text-align: right;">Mínimo</th>
+<th style="text-align: right;">Mediana</th>
+<th style="text-align: right;">Máximo</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: left;">Productividad agrícola (USD/ha)</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">3.691,6</td>
+<td style="text-align: right;">2.733,2</td>
+<td style="text-align: right;">825,8</td>
+<td style="text-align: right;">2.966,0</td>
+<td style="text-align: right;">19.280,1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Superficie regada (%)</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">30,0</td>
+<td style="text-align: right;">28,3</td>
+<td style="text-align: right;">0,0</td>
+<td style="text-align: right;">28,0</td>
+<td style="text-align: right;">88,2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Crédito agrícola (USD/ha)</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">1.648,0</td>
+<td style="text-align: right;">2.014,0</td>
+<td style="text-align: right;">97,3</td>
+<td style="text-align: right;">954,7</td>
+<td style="text-align: right;">8.842,0</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;">Pobreza rural (%)</td>
-<td style="text-align: left;">23</td>
-<td style="text-align: left;">37,3</td>
-<td style="text-align: left;">36,8</td>
-<td style="text-align: left;">16,7</td>
-<td style="text-align: left;">45</td>
-<td style="text-align: left;">13,1 (Tungurahua)</td>
-<td style="text-align: left;">76,8 (Morona Santiago)</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">41,6</td>
+<td style="text-align: right;">18,2</td>
+<td style="text-align: right;">13,1</td>
+<td style="text-align: right;">41,7</td>
+<td style="text-align: right;">83,9</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">Escolaridad rural (años)</td>
-<td style="text-align: left;">23</td>
-<td style="text-align: left;">7,4</td>
-<td style="text-align: left;">7,3</td>
-<td style="text-align: left;">0,9</td>
-<td style="text-align: left;">12</td>
-<td style="text-align: left;">5,9 (Imbabura)</td>
-<td style="text-align: left;">9,5 (Pastaza)</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">7,2</td>
+<td style="text-align: right;">0,9</td>
+<td style="text-align: right;">5,4</td>
+<td style="text-align: right;">7,1</td>
+<td style="text-align: right;">9,5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Población rural</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">254.625,4</td>
+<td style="text-align: right;">147.195,6</td>
+<td style="text-align: right;">24.957,7</td>
+<td style="text-align: right;">205.137,4</td>
+<td style="text-align: right;">627.725,0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Densidad vial (km/100 km²)</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">5,3</td>
+<td style="text-align: right;">2,4</td>
+<td style="text-align: right;">0,5</td>
+<td style="text-align: right;">5,5</td>
+<td style="text-align: right;">9,6</td>
 </tr>
 </tbody>
 </table>
-<p><em>Panel B. Pobreza y escolaridad según el desempeño productivo (Bajo: cuartil inferior; Alto: cuartil superior)</em></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 10%">
-<col style="width: 1%">
-<col style="width: 47%">
-<col style="width: 9%">
-<col style="width: 8%">
-<col style="width: 12%">
-<col style="width: 11%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Grupo</th>
-<th style="text-align: left;">n</th>
-<th style="text-align: left;">Provincias</th>
-<th style="text-align: left;">Pobreza: mediana (%)</th>
-<th style="text-align: left;">Pobreza: media (%)</th>
-<th style="text-align: left;">Escolaridad: mediana (años)</th>
-<th style="text-align: left;">Escolaridad: media (años)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Bajo</td>
-<td style="text-align: left;">6</td>
-<td style="text-align: left;">Manabí, Bolívar, Chimborazo, Morona Santiago, Loja, Zamora Chinchipe</td>
-<td style="text-align: left;">37,2</td>
-<td style="text-align: left;">44,1</td>
-<td style="text-align: left;">6,9</td>
-<td style="text-align: left;">7,1</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Intermedio</td>
-<td style="text-align: left;">11</td>
-<td style="text-align: left;">Santa Elena, Carchi, Guayas, Tungurahua, Santo Domingo, Napo, Pastaza, Esmeraldas, Azuay, Orellana, Sucumbíos</td>
-<td style="text-align: left;">42,7</td>
-<td style="text-align: left;">40,3</td>
-<td style="text-align: left;">7,5</td>
-<td style="text-align: left;">7,6</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Alto</td>
-<td style="text-align: left;">6</td>
-<td style="text-align: left;">Pichincha, Cotopaxi, El Oro, Imbabura, Cañar, Los Ríos</td>
-<td style="text-align: left;">23,9</td>
-<td style="text-align: left;">25,2</td>
-<td style="text-align: left;">7,3</td>
-<td style="text-align: left;">7,2</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Kruskal-Wallis (p-valor)</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">0,107</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">0,524</td>
-<td style="text-align: left;"></td>
-</tr>
-</tbody>
-</table>
-<p><em>Panel C. Pobreza y escolaridad según la región natural</em></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 11%">
-<col style="width: 1%">
-<col style="width: 42%">
-<col style="width: 9%">
-<col style="width: 8%">
-<col style="width: 13%">
-<col style="width: 12%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Grupo</th>
-<th style="text-align: left;">n</th>
-<th style="text-align: left;">Provincias</th>
-<th style="text-align: left;">Pobreza: mediana (%)</th>
-<th style="text-align: left;">Pobreza: media (%)</th>
-<th style="text-align: left;">Escolaridad: mediana (años)</th>
-<th style="text-align: left;">Escolaridad: media (años)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Costa</td>
-<td style="text-align: left;">7</td>
-<td style="text-align: left;">El Oro, Los Ríos, Santa Elena, Guayas, Santo Domingo, Esmeraldas, Manabí</td>
-<td style="text-align: left;">30,0</td>
-<td style="text-align: left;">32,4</td>
-<td style="text-align: left;">6,8</td>
-<td style="text-align: left;">7,0</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Sierra</td>
-<td style="text-align: left;">10</td>
-<td style="text-align: left;">Pichincha, Cotopaxi, Imbabura, Cañar, Carchi, Tungurahua, Azuay, Bolívar, Chimborazo, Loja</td>
-<td style="text-align: left;">30,2</td>
-<td style="text-align: left;">31,0</td>
-<td style="text-align: left;">7,2</td>
-<td style="text-align: left;">7,0</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Amazonía</td>
-<td style="text-align: left;">6</td>
-<td style="text-align: left;">Napo, Pastaza, Orellana, Sucumbíos, Morona Santiago, Zamora Chinchipe</td>
-<td style="text-align: left;">53,3</td>
-<td style="text-align: left;">53,6</td>
-<td style="text-align: left;">8,3</td>
-<td style="text-align: left;">8,5</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Kruskal-Wallis (p-valor)</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">0,028</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">0,003</td>
-<td style="text-align: left;"></td>
-</tr>
-</tbody>
-</table>
+</div>
+</div>
 <div class="tabla-num">
 <p><strong>Tabla 4</strong></p>
 </div>
 <div class="tabla-titulo">
-<p><em>Intensidad de la asociación entre los determinantes y la productividad</em></p>
+<p><em>Cobertura de precios por fuente, 2025</em></p>
 </div>
-<p><em>Panel A. Asociación de cada variable con la productividad (n = 23). Productividad y crédito en log10; coeficientes en desviaciones estándar</em></p>
-<table class="caption-top table">
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 9%">
-<col style="width: 4%">
-<col style="width: 5%">
-<col style="width: 7%">
-<col style="width: 2%">
-<col style="width: 5%">
-<col style="width: 7%">
-<col style="width: 6%">
-<col style="width: 6%">
-<col style="width: 3%">
-<col style="width: 1%">
+<col style="width: 29%">
 <col style="width: 12%">
-<col style="width: 6%">
-<col style="width: 9%">
-<col style="width: 11%">
-</colgroup>
-<thead>
-<tr class="header">
-<th style="text-align: left;">Variable</th>
-<th style="text-align: left;">Rol</th>
-<th style="text-align: left;">ρ de Spearman</th>
-<th style="text-align: left;">IC 95 % (bootstrap)</th>
-<th style="text-align: left;">p-valor</th>
-<th style="text-align: left;">R² simple (log)</th>
-<th style="text-align: left;">Coef. estandarizado</th>
-<th style="text-align: left;">IC 95 % del coef.</th>
-<th style="text-align: left;">p-valor del coef.</th>
-<th style="text-align: left;">R² parcial</th>
-<th style="text-align: left;">VIF</th>
-<th style="text-align: left;">Rango del coef. sin una provincia</th>
-<th style="text-align: left;">Cambios de signo</th>
-<th style="text-align: left;">Posición por |ρ|</th>
-<th style="text-align: left;">Posición por |coef.|</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Riego (%)</td>
-<td style="text-align: left;">Determinante</td>
-<td style="text-align: left;">0,55</td>
-<td style="text-align: left;">0,23 a 0,75</td>
-<td style="text-align: left;">0,006</td>
-<td style="text-align: left;">0,22</td>
-<td style="text-align: left;">0,39</td>
-<td style="text-align: left;">-0,11 a 0,88</td>
-<td style="text-align: left;">0,117</td>
-<td style="text-align: left;">0,13</td>
-<td style="text-align: left;">1,7</td>
-<td style="text-align: left;">0,29 a 0,55</td>
-<td style="text-align: left;">0</td>
-<td style="text-align: left;">1</td>
-<td style="text-align: left;">2</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Pobreza rural (%)</td>
-<td style="text-align: left;">Contexto</td>
-<td style="text-align: left;">-0,45</td>
-<td style="text-align: left;">-0,70 a -0,07</td>
-<td style="text-align: left;">0,033</td>
-<td style="text-align: left;">0,25</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">2</td>
-<td style="text-align: left;">—</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Vías arteriales</td>
-<td style="text-align: left;">Determinante</td>
-<td style="text-align: left;">0,42</td>
-<td style="text-align: left;">-0,00 a 0,72</td>
-<td style="text-align: left;">0,044</td>
-<td style="text-align: left;">0,08</td>
-<td style="text-align: left;">0,04</td>
-<td style="text-align: left;">-0,40 a 0,49</td>
-<td style="text-align: left;">0,847</td>
-<td style="text-align: left;">0,00</td>
-<td style="text-align: left;">1,4</td>
-<td style="text-align: left;">-0,03 a 0,22</td>
-<td style="text-align: left;">3</td>
-<td style="text-align: left;">3</td>
-<td style="text-align: left;">4</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Crédito (USD/ha)</td>
-<td style="text-align: left;">Determinante</td>
-<td style="text-align: left;">0,31</td>
-<td style="text-align: left;">-0,11 a 0,66</td>
-<td style="text-align: left;">0,154</td>
-<td style="text-align: left;">0,23</td>
-<td style="text-align: left;">0,45</td>
-<td style="text-align: left;">0,03 a 0,88</td>
-<td style="text-align: left;">0,037</td>
-<td style="text-align: left;">0,22</td>
-<td style="text-align: left;">1,3</td>
-<td style="text-align: left;">0,15 a 0,57</td>
-<td style="text-align: left;">0</td>
-<td style="text-align: left;">4</td>
-<td style="text-align: left;">1</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Vías, total</td>
-<td style="text-align: left;">Determinante</td>
-<td style="text-align: left;">0,13</td>
-<td style="text-align: left;">-0,35 a 0,53</td>
-<td style="text-align: left;">0,565</td>
-<td style="text-align: left;">0,02</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">5</td>
-<td style="text-align: left;">—</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Escolaridad rural (años)</td>
-<td style="text-align: left;">Contexto</td>
-<td style="text-align: left;">-0,10</td>
-<td style="text-align: left;">-0,51 a 0,35</td>
-<td style="text-align: left;">0,654</td>
-<td style="text-align: left;">0,00</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">—</td>
-<td style="text-align: left;">6</td>
-<td style="text-align: left;">—</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Vías colectoras</td>
-<td style="text-align: left;">Determinante</td>
-<td style="text-align: left;">0,09</td>
-<td style="text-align: left;">-0,36 a 0,52</td>
-<td style="text-align: left;">0,686</td>
-<td style="text-align: left;">0,00</td>
-<td style="text-align: left;">-0,33</td>
-<td style="text-align: left;">-0,75 a 0,10</td>
-<td style="text-align: left;">0,122</td>
-<td style="text-align: left;">0,13</td>
-<td style="text-align: left;">1,3</td>
-<td style="text-align: left;">-0,42 a -0,24</td>
-<td style="text-align: left;">0</td>
-<td style="text-align: left;">7</td>
-<td style="text-align: left;">3</td>
-</tr>
-</tbody>
-</table>
-<p><em>Panel B. Ajuste y diagnóstico del modelo de determinantes (riego, crédito, vías arteriales y colectoras)</em></p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Indicador</th>
-<th style="text-align: left;">Valor</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;">Provincias (n)</td>
-<td style="text-align: left;">23</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">R²</td>
-<td style="text-align: left;">0,42</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">R² ajustado</td>
-<td style="text-align: left;">0,29</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">F (gl)</td>
-<td style="text-align: left;">3,29 (4; 18)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">p-valor del modelo</td>
-<td style="text-align: left;">0,034</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Shapiro-Wilk de los residuos (p)</td>
-<td style="text-align: left;">0,235</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Distancia de Cook máxima (provincia)</td>
-<td style="text-align: left;">0,55 (Pichincha)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">VIF máximo</td>
-<td style="text-align: left;">1,7</td>
-</tr>
-</tbody>
-</table>
-<p><em>Panel C. Modelo ampliado: se añaden pobreza y escolaridad rural como variables de contexto</em></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 43%">
-<col style="width: 27%">
+<col style="width: 12%">
+<col style="width: 13%">
 <col style="width: 17%">
-<col style="width: 10%">
+<col style="width: 14%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;">Variable</th>
-<th style="text-align: left;">Coef. estandarizado</th>
-<th style="text-align: left;">IC 95 %</th>
-<th style="text-align: left;">p-valor</th>
+<th style="text-align: left;">Fuente</th>
+<th style="text-align: right;">Registros</th>
+<th style="text-align: right;">Área (ha)</th>
+<th style="text-align: right;">% del área</th>
+<th style="text-align: right;">Valor (USD)</th>
+<th style="text-align: right;">% del valor</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Riego (%)</td>
-<td style="text-align: left;">0,34</td>
-<td style="text-align: left;">-0,19 a 0,86</td>
-<td style="text-align: left;">0,193</td>
+<td style="text-align: left;">Provincial</td>
+<td style="text-align: right;">14065</td>
+<td style="text-align: right;">1.718.541</td>
+<td style="text-align: right;">79,8</td>
+<td style="text-align: right;">8.997.823.527</td>
+<td style="text-align: right;">88,2</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Crédito (USD/ha)</td>
-<td style="text-align: left;">0,39</td>
-<td style="text-align: left;">-0,13 a 0,92</td>
-<td style="text-align: left;">0,132</td>
+<td style="text-align: left;">Nacional</td>
+<td style="text-align: right;">6601</td>
+<td style="text-align: right;">301.820</td>
+<td style="text-align: right;">14,0</td>
+<td style="text-align: right;">1.189.925.062</td>
+<td style="text-align: right;">11,7</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Vías arteriales</td>
-<td style="text-align: left;">-0,05</td>
-<td style="text-align: left;">-0,55 a 0,46</td>
-<td style="text-align: left;">0,848</td>
+<td style="text-align: left;">Sin precio</td>
+<td style="text-align: right;">4291</td>
+<td style="text-align: right;">117.043</td>
+<td style="text-align: right;">5,4</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Vías colectoras</td>
-<td style="text-align: left;">-0,45</td>
-<td style="text-align: left;">-1,08 a 0,19</td>
-<td style="text-align: left;">0,156</td>
+<td style="text-align: left;">Nacional, año cercano</td>
+<td style="text-align: right;">350</td>
+<td style="text-align: right;">10.482</td>
+<td style="text-align: right;">0,5</td>
+<td style="text-align: right;">10.293.908</td>
+<td style="text-align: right;">0,1</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Pobreza rural (%)</td>
-<td style="text-align: left;">-0,19</td>
-<td style="text-align: left;">-0,72 a 0,34</td>
-<td style="text-align: left;">0,455</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Escolaridad rural (años)</td>
-<td style="text-align: left;">-0,17</td>
-<td style="text-align: left;">-0,78 a 0,43</td>
-<td style="text-align: left;">0,554</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">R² ajustado del modelo ampliado</td>
-<td style="text-align: left;">0,25</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
+<td style="text-align: left;">Provincial, año cercano</td>
+<td style="text-align: right;">126</td>
+<td style="text-align: right;">5.372</td>
+<td style="text-align: right;">0,2</td>
+<td style="text-align: right;">6.663.919</td>
+<td style="text-align: right;">0,1</td>
 </tr>
 </tbody>
 </table>
+</div>
+</div>
+<p>La mayor parte del área y del valor se cubre con precios provinciales. El precio nacional y el fallback temporal completan la cobertura. Los cultivos sin precio representan alrededor de 5,4 % del área cosechada y se excluyen del cálculo principal. La tabla 5 detalla esos cultivos.</p>
+<div class="tabla-num">
+<p><strong>Tabla 5</strong></p>
+</div>
+<div class="tabla-titulo">
+<p><em>Cultivos sin precio excluidos del cálculo principal, 2025</em></p>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 30%">
+<col style="width: 14%">
+<col style="width: 23%">
+<col style="width: 17%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Cultivo</th>
+<th style="text-align: left;">Tipo</th>
+<th style="text-align: right;">Área cosechada (ha)</th>
+<th style="text-align: right;">Producción (t)</th>
+<th style="text-align: right;">Provincias</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">OTROS TRANSITORIOS</td>
+<td style="text-align: left;">transitorio</td>
+<td style="text-align: right;">36.717</td>
+<td style="text-align: right;">300.375</td>
+<td style="text-align: right;">21</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">OTROS PERMANENTES</td>
+<td style="text-align: left;">permanente</td>
+<td style="text-align: right;">33.523</td>
+<td style="text-align: right;">208.240</td>
+<td style="text-align: right;">23</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MANGO (FRUTA FRESCA)</td>
+<td style="text-align: left;">permanente</td>
+<td style="text-align: right;">29.040</td>
+<td style="text-align: right;">348.370</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">TABACO</td>
+<td style="text-align: left;">transitorio</td>
+<td style="text-align: right;">6.811</td>
+<td style="text-align: right;">9.260</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">MAIZ DURO CHOCLO (CHOCLO)</td>
+<td style="text-align: left;">transitorio</td>
+<td style="text-align: right;">4.700</td>
+<td style="text-align: right;">18.153</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">ORITO (FRUTA FRESCA)</td>
+<td style="text-align: left;">permanente</td>
+<td style="text-align: right;">3.576</td>
+<td style="text-align: right;">24.472</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ARVEJA SECA (GRANO SECO)</td>
+<td style="text-align: left;">transitorio</td>
+<td style="text-align: right;">1.374</td>
+<td style="text-align: right;">685</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">HABA SECA (GRANO SECO)</td>
+<td style="text-align: left;">transitorio</td>
+<td style="text-align: right;">1.302</td>
+<td style="text-align: right;">895</td>
+<td style="text-align: right;">12</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section id="asociaciones-simples" class="level2">
+<h2 class="anchored" data-anchor-id="asociaciones-simples">7. Asociaciones simples</h2>
+<div class="tabla-num">
+<p><strong>Tabla 6</strong></p>
+</div>
+<div class="tabla-titulo">
+<p><em>Correlaciones de Pearson entre las variables del panel</em></p>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 12%">
+<col style="width: 5%">
+<col style="width: 9%">
+<col style="width: 12%">
+<col style="width: 16%">
+<col style="width: 14%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Variable</th>
+<th style="text-align: right;">Productividad</th>
+<th style="text-align: right;">Riego</th>
+<th style="text-align: right;">Crédito/ha</th>
+<th style="text-align: right;">Pobreza rural</th>
+<th style="text-align: right;">Escolaridad rural</th>
+<th style="text-align: right;">Población rural</th>
+<th style="text-align: right;">Densidad vial</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Productividad</td>
+<td style="text-align: right;">1,00</td>
+<td style="text-align: right;">0,53</td>
+<td style="text-align: right;">-0,00</td>
+<td style="text-align: right;">-0,30</td>
+<td style="text-align: right;">0,03</td>
+<td style="text-align: right;">-0,16</td>
+<td style="text-align: right;">0,12</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Riego</td>
+<td style="text-align: right;">0,53</td>
+<td style="text-align: right;">1,00</td>
+<td style="text-align: right;">0,20</td>
+<td style="text-align: right;">-0,54</td>
+<td style="text-align: right;">-0,34</td>
+<td style="text-align: right;">0,15</td>
+<td style="text-align: right;">0,52</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Crédito/ha</td>
+<td style="text-align: right;">-0,00</td>
+<td style="text-align: right;">0,20</td>
+<td style="text-align: right;">1,00</td>
+<td style="text-align: right;">-0,53</td>
+<td style="text-align: right;">-0,02</td>
+<td style="text-align: right;">0,42</td>
+<td style="text-align: right;">0,23</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pobreza rural</td>
+<td style="text-align: right;">-0,30</td>
+<td style="text-align: right;">-0,54</td>
+<td style="text-align: right;">-0,53</td>
+<td style="text-align: right;">1,00</td>
+<td style="text-align: right;">0,17</td>
+<td style="text-align: right;">-0,38</td>
+<td style="text-align: right;">-0,53</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Escolaridad rural</td>
+<td style="text-align: right;">0,03</td>
+<td style="text-align: right;">-0,34</td>
+<td style="text-align: right;">-0,02</td>
+<td style="text-align: right;">0,17</td>
+<td style="text-align: right;">1,00</td>
+<td style="text-align: right;">-0,42</td>
+<td style="text-align: right;">-0,58</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Población rural</td>
+<td style="text-align: right;">-0,16</td>
+<td style="text-align: right;">0,15</td>
+<td style="text-align: right;">0,42</td>
+<td style="text-align: right;">-0,38</td>
+<td style="text-align: right;">-0,42</td>
+<td style="text-align: right;">1,00</td>
+<td style="text-align: right;">0,23</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Densidad vial</td>
+<td style="text-align: right;">0,12</td>
+<td style="text-align: right;">0,52</td>
+<td style="text-align: right;">0,23</td>
+<td style="text-align: right;">-0,53</td>
+<td style="text-align: right;">-0,58</td>
+<td style="text-align: right;">0,23</td>
+<td style="text-align: right;">1,00</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>La productividad se asocia positivamente con el riego, el crédito por hectárea y la densidad vial, y negativamente con la pobreza rural. La escolaridad rural presenta una asociación positiva. Estas correlaciones son simples y no controlan por otras variables; su objetivo es describir el patrón territorial, no estimar relaciones causales.</p>
 
 
 </section>

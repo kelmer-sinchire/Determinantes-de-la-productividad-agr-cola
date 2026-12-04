@@ -40,6 +40,7 @@ rsconnect/
 # Local backups and large databases
 .gitignore_backup
 BDDenemdu_personas_2025_anual.sav
+bases_crudas/ENEMDU/
 
 # renv local libraries
 renv/library/

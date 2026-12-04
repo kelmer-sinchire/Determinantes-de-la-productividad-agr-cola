@@ -144,28 +144,69 @@ prod_prov <- base2 %>%
 saveRDS(prod_prov, "productividad_usd_ha_2025.rds")
 saveRDS(base2,     "base2_espac_precios_2025.rds")
 
-# ---- 7. Revisiones (opcionales) ----
-prod_prov %>% select(provincia_nom, prod_usd_ha, sup) %>% print(n = 25)
+# ---- 7. Trazabilidad: cobertura y sensibilidad de precios ----
+# Se excluye el código 90 (sin provincia) para que los totales coincidan con la base final.
+base_cob <- base2 %>% filter(provincia %in% prod_prov$provincia)
+dir_tablas <- "../resultados/tablas"
+dir.create(dir_tablas, showWarnings = FALSE, recursive = TRUE)
 
-base2 %>% group_by(fuente) %>%                      # cobertura de precios
-  summarise(sup = sum(sup_exp, na.rm = TRUE), .groups = "drop") %>%
-  mutate(pct = round(100 * sup / sum(sup), 1))
+cobertura <- base_cob %>%
+  group_by(fuente) %>%
+  summarise(registros = n(),
+            superficie_ha = sum(sup_exp, na.rm = TRUE),
+            valor_usd = sum(valor_usd, na.rm = TRUE), .groups = "drop") %>%
+  mutate(pct_superficie = 100 * superficie_ha / sum(superficie_ha),
+         pct_valor = 100 * valor_usd / sum(valor_usd)) %>%
+  rename(fuente_precio = fuente) %>%
+  arrange(desc(superficie_ha))
+write_excel_csv2(cobertura, file.path(dir_tablas, "cobertura_precios_2025.csv"))
 
-base2 %>% filter(fuente == "imputado") %>%          # cultivos imputados
-  group_by(cultivo) %>% summarise(sup = sum(sup_exp, na.rm = TRUE)) %>%
-  arrange(desc(sup)) %>% print(n = 15)
+cultivos_imputados <- base_cob %>%
+  filter(fuente == "imputado") %>%
+  group_by(cultivo) %>%
+  summarise(registros = n(),
+            superficie_ha = sum(sup_exp, na.rm = TRUE), .groups = "drop") %>%
+  mutate(pct_superficie_imputada = 100 * superficie_ha / sum(superficie_ha)) %>%
+  arrange(desc(superficie_ha))
+write_excel_csv2(cultivos_imputados,
+                 file.path(dir_tablas, "cultivos_precio_imputado_2025.csv"))
 
-base2 %>% filter(extremo) %>% count(cultivo, sort = TRUE) %>% print(n = 10)
+cobertura_prov <- base_cob %>%
+  group_by(provincia) %>%
+  summarise(sup_total = sum(sup_exp, na.rm = TRUE),
+            sup_imputada = sum(sup_exp[fuente == "imputado"], na.rm = TRUE),
+            .groups = "drop") %>%
+  mutate(provincia_nom = unname(prov_nombres[provincia]),
+         pct_imputado = 100 * sup_imputada / sup_total) %>%
+  arrange(desc(pct_imputado)) %>%
+  select(provincia, provincia_nom, sup_total, sup_imputada, pct_imputado)
+write_excel_csv2(cobertura_prov,
+                 file.path(dir_tablas, "cobertura_imputada_provincia_2025.csv"))
+
+topados <- base_cob %>%
+  filter(extremo) %>%
+  count(cultivo, name = "registros", sort = TRUE)
+write_excel_csv2(topados, file.path(dir_tablas, "registros_topados_p99_2025.csv"))
 
 sens <- function(k) {                               # sensibilidad del precio imputado
-  base2 %>%
+  base_cob %>%
     mutate(v = if_else(fuente == "imputado", valor_usd * k, valor_usd)) %>%
     group_by(provincia) %>%
     summarise(r = sum(v, na.rm = TRUE) / sum(sup_exp, na.rm = TRUE), .groups = "drop")
 }
-prod_prov %>%
+sensibilidad <- prod_prov %>%
   left_join(sens(0.5), by = "provincia") %>% rename(r_mitad = r) %>%
   left_join(sens(1.5), by = "provincia") %>% rename(r_150 = r) %>%
-  mutate(var_baja = round(100 * (r_mitad / prod_usd_ha - 1), 1),
-         var_alta = round(100 * (r_150  / prod_usd_ha - 1), 1)) %>%
-  select(provincia_nom, prod_usd_ha, var_baja, var_alta) %>% print(n = 25)
+  mutate(var_baja_pct = 100 * (r_mitad / prod_usd_ha - 1),
+         var_alta_pct = 100 * (r_150  / prod_usd_ha - 1)) %>%
+  select(provincia, provincia_nom, prod_usd_ha, var_baja_pct, var_alta_pct) %>%
+  arrange(var_alta_pct)
+write_excel_csv2(sensibilidad,
+                 file.path(dir_tablas, "sensibilidad_precio_imputado_2025.csv"))
+
+# ---- 8. Revisiones ----
+prod_prov %>% select(provincia_nom, prod_usd_ha, sup) %>% print(n = 25)
+cobertura %>% print()
+cultivos_imputados %>% print(n = 15)
+topados %>% print(n = 10)
+sensibilidad %>% print(n = 25)
